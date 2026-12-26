@@ -1,0 +1,6 @@
+pandas>=2.0
+plotly>=5.0
+streamlit>=1.49
+scikit-learn>=1.0
+joblib>=1.2
+vaderSentiment>=3.3.2

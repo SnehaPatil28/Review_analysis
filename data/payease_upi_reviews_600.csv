@@ -1,0 +1,661 @@
+review_id,app_name,review_date,language,rating,review_text,app_version,helpful_votes,ground_truth_theme
+REV_0001,PayEase UPI,2026-09-27,Hinglish,1,"Bhai bank se paise kat gaye par receiver ko nahi mile, 4 din se refund atka hua hai. Next update mein sudharo please.",4.7.1,0,Payment & Refund Delays
+REV_0002,PayEase UPI,2026-09-27,English,5,Clean interface and instant bill payment reminders. My go-to daily payment app. Great work!,4.7.1,0,Positive Experience & Rewards
+REV_0003,PayEase UPI,2026-09-27,Hindi,2,कोई हेल्पलाइन नंबर नहीं है और ईमेल का कभी जवाब नहीं आता। कृपया जल्दी ठीक करें।,4.5.2,0,Customer Support Unresponsive
+REV_0004,PayEase UPI,2026-09-27,Hinglish,2,"Splash screen pe hi app freeze ho jata hai, force stop karke dubara kholna padta hai. Bohot irritating hai.",4.5.2,1,App Crashes & Freezing
+REV_0005,PayEase UPI,2026-09-27,Hinglish,1,"SIM change karne ke baad login hi nahi ho raha, SMS verification baar-baar fail ho raha hai. Thanks team.",4.5.2,1,Login & OTP Failures
+REV_0006,PayEase UPI,2026-09-27,Hinglish,1,"SIM change karne ke baad login hi nahi ho raha, SMS verification baar-baar fail ho raha hai. Bohot irritating hai.",4.5.2,1,Login & OTP Failures
+REV_0007,PayEase UPI,2026-09-27,Hindi,1,फेल ट्रांजैक्शन का रिफंड आने में 72 घंटे लग गए। बिल भरते समय बहुत परेशानी होती है। बहुत निराशा हुई।,4.6.0,1,Payment & Refund Delays
+REV_0008,PayEase UPI,2026-09-28,Hindi,1,बिजली के बिल के लिए दो बार पैसे कट गए। बहुत ही खराब पेमेंट सिस्टम है।,4.6.0,28,Payment & Refund Delays
+REV_0009,PayEase UPI,2026-09-28,Hinglish,2,"5 din pehle ticket raise kiya tha stuck payment ke liye, bina solve kiye close kar diya. Next update mein sudharo please.",4.7.3,5,Customer Support Unresponsive
+REV_0010,PayEase UPI,2026-09-28,English,2,Bank server error keeps popping up even when other UPI apps work fine. Using on Android.,4.7.3,0,Payment & Refund Delays
+REV_0011,PayEase UPI,2026-09-28,English,1,Unusable after the latest patch. Keeps crashing mid-payment! Please fix urgently.,4.6.0,0,App Crashes & Freezing
+REV_0012,PayEase UPI,2026-09-28,Hindi,1,बिजली के बिल के लिए दो बार पैसे कट गए। बहुत ही खराब पेमेंट सिस्टम है। धन्यवाद।,4.6.0,25,Payment & Refund Delays
+REV_0013,PayEase UPI,2026-09-29,English,5,Clean interface and instant bill payment reminders. My go-to daily payment app. Great work!,4.7.1,1,Positive Experience & Rewards
+REV_0014,PayEase UPI,2026-09-29,English,1,Support chat is just a useless bot that loops the same answers. Impossible to reach a human. Hope team sees this.,4.5.2,1,Customer Support Unresponsive
+REV_0015,PayEase UPI,2026-09-29,English,2,"Fingerprint unlock stopped working after update, forcing me to enter PIN repeatedly.",4.7.3,0,Login & OTP Failures
+REV_0016,PayEase UPI,2026-09-29,Hinglish,2,Shaam ke time PayEase UPI pe UPI payment processing pe hi ghumta rehta hai.,4.7.3,1,Payment & Refund Delays
+REV_0017,PayEase UPI,2026-09-29,English,1,Money got debited from my bank account on PayEase UPI but the merchant never received it. Been 4 days with no refund! Please fix urgently.,4.5.2,0,Payment & Refund Delays
+REV_0018,PayEase UPI,2026-09-29,English,1,"Ever since the v4.8 update, PayEase UPI crashes immediately when I tap on transaction history. Thanks.",4.6.0,2,App Crashes & Freezing
+REV_0019,PayEase UPI,2026-09-30,Hindi,2,शाम के समय यूपीआई पेमेंट प्रोसेसिंग पर ही अटक जाता है।,4.5.2,5,Payment & Refund Delays
+REV_0020,PayEase UPI,2026-09-30,Hinglish,1,Electricity bill ke liye double payment deduct ho gaya auto-pay se. Jaldi fix karo bhai.,4.6.0,2,Payment & Refund Delays
+REV_0021,PayEase UPI,2026-09-30,English,2,App freezes completely on the splash screen. Have to force close it twice just to pay. Using on Android.,4.6.0,1,App Crashes & Freezing
+REV_0022,PayEase UPI,2026-10-01,English,2,App keeps logging me out randomly every two days and asks for device binding again. Thanks.,4.6.0,5,Login & OTP Failures
+REV_0023,PayEase UPI,2026-10-01,English,1,Failed transaction took 72 hours to refund. Very stressful when paying bills. Hope team sees this.,4.6.0,45,Payment & Refund Delays
+REV_0024,PayEase UPI,2026-10-01,English,1,OTP arrives after 10 minutes when the session has already expired. Using on Android.,4.5.2,2,Login & OTP Failures
+REV_0025,PayEase UPI,2026-10-01,English,1,Money got debited from my bank account on PayEase UPI but the merchant never received it. Been 4 days with no refund! Disappointed.,4.7.1,2,Payment & Refund Delays
+REV_0026,PayEase UPI,2026-10-01,English,2,QR scanner takes forever to detect codes and then fails at the PIN screen. Hope team sees this.,4.5.2,45,Payment & Refund Delays
+REV_0027,PayEase UPI,2026-10-01,Hindi,2,बैंक बैलेंस चेक करने पर स्क्रीन पूरी सफेद हो जाती है। धन्यवाद।,4.7.3,0,App Crashes & Freezing
+REV_0028,PayEase UPI,2026-10-01,Hinglish,1,Latest update ke baad transaction history kholte hi PayEase UPI crash ho jata hai. Jaldi fix karo bhai.,4.7.1,7,App Crashes & Freezing
+REV_0029,PayEase UPI,2026-10-01,English,1,AutoPay deducted twice this month for my electricity bill. Terrible payment handling. Please fix urgently.,4.7.1,0,Payment & Refund Delays
+REV_0030,PayEase UPI,2026-10-01,Hinglish,2,Shaam ke time PayEase UPI pe UPI payment processing pe hi ghumta rehta hai. Bohot irritating hai.,4.5.2,28,Payment & Refund Delays
+REV_0031,PayEase UPI,2026-10-01,Hindi,1,PayEase UPI से बैंक खाते से पैसे कट गए लेकिन सामने वाले को नहीं मिले। 4 दिन हो गए रिफंड नहीं आया! उम्मीद है टीम इसे सुधारेगी।,4.5.2,0,Payment & Refund Delays
+REV_0032,PayEase UPI,2026-10-02,Hindi,2,शाम के समय यूपीआई पेमेंट प्रोसेसिंग पर ही अटक जाता है। धन्यवाद।,4.7.3,1,Payment & Refund Delays
+REV_0033,PayEase UPI,2026-10-02,English,2,No phone helpline number available and email support never replies. Using on Android.,4.7.1,0,Customer Support Unresponsive
+REV_0034,PayEase UPI,2026-10-02,Hindi,1,PayEase UPI से बैंक खाते से पैसे कट गए लेकिन सामने वाले को नहीं मिले। 4 दिन हो गए रिफंड नहीं आया!,4.6.0,27,Payment & Refund Delays
+REV_0035,PayEase UPI,2026-10-02,Hindi,2,बाकी ऐप्स सही चल रहे हैं पर इसमें बार-बार बैंक सर्वर एरर दिखाता है। बहुत निराशा हुई।,4.6.0,0,Payment & Refund Delays
+REV_0036,PayEase UPI,2026-10-02,English,2,"Fingerprint unlock stopped working after update, forcing me to enter PIN repeatedly. Using on Android.",4.5.2,0,Login & OTP Failures
+REV_0037,PayEase UPI,2026-10-02,Hindi,3,स्कैन और पे बटन के ऊपर बहुत ज़्यादा लोन के विज्ञापन और पॉप-अप आते हैं। बहुत निराशा हुई।,4.6.0,28,UI Clutter & Battery Drain
+REV_0038,PayEase UPI,2026-10-02,English,2,Screen goes blank white whenever I try to check my bank balance.,4.7.1,1,App Crashes & Freezing
+REV_0039,PayEase UPI,2026-10-03,Hindi,1,फेल ट्रांजैक्शन का रिफंड आने में 72 घंटे लग गए। बिल भरते समय बहुत परेशानी होती है।,4.6.0,20,Payment & Refund Delays
+REV_0040,PayEase UPI,2026-10-03,Hinglish,5,"Daily use ke liye best app hai, bill reminders aur split expense feature kaafi helpful hai. Keep it up!",4.5.2,1,Positive Experience & Rewards
+REV_0041,PayEase UPI,2026-10-03,English,2,App keeps logging me out randomly every two days and asks for device binding again. Please fix urgently.,4.7.1,0,Login & OTP Failures
+REV_0042,PayEase UPI,2026-10-03,English,1,Cannot log back in after changing my SIM card. SMS verification fails every single time. Disappointed.,4.5.2,2,Login & OTP Failures
+REV_0043,PayEase UPI,2026-10-04,Hinglish,2,Har do din mein apne aap logout ho jata hai aur phir se bank verify karna padta hai. Next update mein sudharo please.,4.5.2,0,Login & OTP Failures
+REV_0044,PayEase UPI,2026-10-04,Hindi,1,बिजली के बिल के लिए दो बार पैसे कट गए। बहुत ही खराब पेमेंट सिस्टम है। धन्यवाद।,4.7.1,5,Payment & Refund Delays
+REV_0045,PayEase UPI,2026-10-04,Hinglish,2,Har do din mein apne aap logout ho jata hai aur phir se bank verify karna padta hai. Thanks team.,4.7.1,12,Login & OTP Failures
+REV_0046,PayEase UPI,2026-10-04,English,2,No phone helpline number available and email support never replies. Disappointed.,4.5.2,5,Customer Support Unresponsive
+REV_0047,PayEase UPI,2026-10-04,Hinglish,5,"Daily use ke liye best app hai, bill reminders aur split expense feature kaafi helpful hai.",4.5.2,0,Positive Experience & Rewards
+REV_0048,PayEase UPI,2026-10-04,Hinglish,3,Home screen pe itne saare loan ads aur popups bhar diye hain ki Scan & Pay button hi chup jata hai.,4.7.3,2,UI Clutter & Battery Drain
+REV_0049,PayEase UPI,2026-10-04,Hindi,1,ओटीपी 10 मिनट बाद आता है जब तक सेशन एक्सपायर हो चुका होता है। बहुत निराशा हुई।,4.5.2,0,Login & OTP Failures
+REV_0050,PayEase UPI,2026-10-04,Hinglish,2,Bank balance check karne jao toh screen blank white ho jati hai. Jaldi fix karo bhai.,4.6.0,1,App Crashes & Freezing
+REV_0051,PayEase UPI,2026-10-04,English,2,Bank server error keeps popping up even when other UPI apps work fine. Hope team sees this.,4.7.3,2,Payment & Refund Delays
+REV_0052,PayEase UPI,2026-10-05,Hinglish,5,"Ekdum fast UPI transfer hota hai, abhi tak ek bhi payment fail nahi hua. Mast app hai! Mast kaam!",4.7.3,5,Positive Experience & Rewards
+REV_0053,PayEase UPI,2026-10-05,English,2,No phone helpline number available and email support never replies. Please fix urgently.,4.5.2,1,Customer Support Unresponsive
+REV_0054,PayEase UPI,2026-10-05,Hindi,2,नया होम स्क्रीन डिजाइन बहुत उलझा हुआ है। रीसेंट कॉन्टैक्ट्स देखने के लिए 4 बार क्लिक करना पड़ता है। उम्मीद है टीम इसे सुधारेगी।,4.7.3,2,UI Clutter & Battery Drain
+REV_0055,PayEase UPI,2026-10-05,English,3,App drains 18% battery in the background even when I barely open it.,4.6.0,2,UI Clutter & Battery Drain
+REV_0056,PayEase UPI,2026-10-05,Hindi,5,बहुत ही तेज़ यूपीआई ट्रांसफर और अब तक कोई पेमेंट फेल नहीं हुआ। शानदार ऐप! बहुत बढ़िया।,4.7.3,28,Positive Experience & Rewards
+REV_0057,PayEase UPI,2026-10-05,English,2,No phone helpline number available and email support never replies.,4.5.2,12,Customer Support Unresponsive
+REV_0058,PayEase UPI,2026-10-06,English,2,UPI payment gets stuck on processing screen every evening during peak hours. Please fix urgently.,4.7.1,2,Payment & Refund Delays
+REV_0059,PayEase UPI,2026-10-06,English,1,Failed transaction took 72 hours to refund. Very stressful when paying bills. Thanks.,4.5.2,22,Payment & Refund Delays
+REV_0060,PayEase UPI,2026-10-06,Hinglish,3,Home screen pe itne saare loan ads aur popups bhar diye hain ki Scan & Pay button hi chup jata hai. Thanks team.,4.6.0,0,UI Clutter & Battery Drain
+REV_0061,PayEase UPI,2026-10-07,Hindi,2,शुरुआती स्क्रीन पर ही ऐप फ्रीज हो जाता है। पेमेंट करने के लिए दो बार बंद करके चालू करना पड़ता है। कृपया जल्दी ठीक करें।,4.5.2,2,App Crashes & Freezing
+REV_0062,PayEase UPI,2026-10-07,Hinglish,1,"SIM change karne ke baad login hi nahi ho raha, SMS verification baar-baar fail ho raha hai. Bohot irritating hai.",4.6.0,0,Login & OTP Failures
+REV_0063,PayEase UPI,2026-10-07,Hindi,1,फेल ट्रांजैक्शन का रिफंड आने में 72 घंटे लग गए। बिल भरते समय बहुत परेशानी होती है। धन्यवाद।,4.7.3,1,Payment & Refund Delays
+REV_0064,PayEase UPI,2026-10-07,Hindi,2,कोई हेल्पलाइन नंबर नहीं है और ईमेल का कभी जवाब नहीं आता। बहुत निराशा हुई।,4.7.3,2,Customer Support Unresponsive
+REV_0065,PayEase UPI,2026-10-07,Hindi,2,शाम के समय यूपीआई पेमेंट प्रोसेसिंग पर ही अटक जाता है। बहुत निराशा हुई।,4.6.0,2,Payment & Refund Delays
+REV_0066,PayEase UPI,2026-10-07,Hinglish,3,Home screen pe itne saare loan ads aur popups bhar diye hain ki Scan & Pay button hi chup jata hai. Jaldi fix karo bhai.,4.7.1,2,UI Clutter & Battery Drain
+REV_0067,PayEase UPI,2026-10-07,English,1,AutoPay deducted twice this month for my electricity bill. Terrible payment handling. Disappointed.,4.7.1,22,Payment & Refund Delays
+REV_0068,PayEase UPI,2026-10-08,English,2,The new home screen redesign is super confusing. Takes 4 clicks just to see recent contacts. Hope team sees this.,4.7.3,0,UI Clutter & Battery Drain
+REV_0069,PayEase UPI,2026-10-08,English,2,Screen goes blank white whenever I try to check my bank balance. Thanks.,4.7.3,2,App Crashes & Freezing
+REV_0070,PayEase UPI,2026-10-08,English,1,AutoPay deducted twice this month for my electricity bill. Terrible payment handling. Thanks.,4.7.1,2,Payment & Refund Delays
+REV_0071,PayEase UPI,2026-10-08,Hinglish,2,"Naya UI design bohot confusing hai bhai, pehle wala simple aur fast tha. Next update mein sudharo please.",4.7.3,1,UI Clutter & Battery Drain
+REV_0072,PayEase UPI,2026-10-08,Hindi,3,"ऐप बैकग्राउंड में बहुत ज़्यादा बैटरी खर्च करता है, भले ही इसे कम इस्तेमाल करें। कृपया जल्दी ठीक करें।",4.7.1,2,UI Clutter & Battery Drain
+REV_0073,PayEase UPI,2026-10-08,English,2,UPI payment gets stuck on processing screen every evening during peak hours. Disappointed.,4.6.0,45,Payment & Refund Delays
+REV_0074,PayEase UPI,2026-10-08,Hindi,2,फंसे हुए रिफंड के लिए 5 दिन पहले शिकायत की थी और बिना समाधान के टिकट बंद कर दिया गया। कृपया जल्दी ठीक करें।,4.7.1,0,Customer Support Unresponsive
+REV_0075,PayEase UPI,2026-10-08,English,2,App freezes completely on the splash screen. Have to force close it twice just to pay. Thanks.,4.7.1,0,App Crashes & Freezing
+REV_0076,PayEase UPI,2026-10-08,English,2,Bank server error keeps popping up even when other UPI apps work fine. Please fix urgently.,4.5.2,0,Payment & Refund Delays
+REV_0077,PayEase UPI,2026-10-09,English,2,QR scanner takes forever to detect codes and then fails at the PIN screen. Please fix urgently.,4.7.3,0,Payment & Refund Delays
+REV_0078,PayEase UPI,2026-10-09,English,2,App freezes completely on the splash screen. Have to force close it twice just to pay.,4.7.3,0,App Crashes & Freezing
+REV_0079,PayEase UPI,2026-10-09,Hindi,1,बिजली के बिल के लिए दो बार पैसे कट गए। बहुत ही खराब पेमेंट सिस्टम है।,4.7.3,6,Payment & Refund Delays
+REV_0080,PayEase UPI,2026-10-09,English,2,Bank server error keeps popping up even when other UPI apps work fine. Disappointed.,4.7.3,12,Payment & Refund Delays
+REV_0081,PayEase UPI,2026-10-09,Hinglish,1,"Bhai bank se paise kat gaye par receiver ko nahi mile, 4 din se refund atka hua hai. Jaldi fix karo bhai.",4.6.0,5,Payment & Refund Delays
+REV_0082,PayEase UPI,2026-10-09,Hinglish,2,"5 din pehle ticket raise kiya tha stuck payment ke liye, bina solve kiye close kar diya. Bohot irritating hai.",4.7.1,2,Customer Support Unresponsive
+REV_0083,PayEase UPI,2026-10-10,Hinglish,5,"Daily use ke liye best app hai, bill reminders aur split expense feature kaafi helpful hai. Mast kaam!",4.6.0,2,Positive Experience & Rewards
+REV_0084,PayEase UPI,2026-10-10,English,2,The new home screen redesign is super confusing. Takes 4 clicks just to see recent contacts. Disappointed.,4.6.0,0,UI Clutter & Battery Drain
+REV_0085,PayEase UPI,2026-10-10,Hindi,1,PayEase UPI से बैंक खाते से पैसे कट गए लेकिन सामने वाले को नहीं मिले। 4 दिन हो गए रिफंड नहीं आया! कृपया जल्दी ठीक करें।,4.6.0,0,Payment & Refund Delays
+REV_0086,PayEase UPI,2026-10-10,Hinglish,2,Update ke baad fingerprint lock kaam nahi kar raha PayEase UPI mein. Jaldi fix karo bhai.,4.7.1,0,Login & OTP Failures
+REV_0087,PayEase UPI,2026-10-11,Hindi,1,PayEase UPI से बैंक खाते से पैसे कट गए लेकिन सामने वाले को नहीं मिले। 4 दिन हो गए रिफंड नहीं आया! धन्यवाद।,4.7.3,1,Payment & Refund Delays
+REV_0088,PayEase UPI,2026-10-11,English,2,Raised a complaint ticket 5 days ago for a stuck refund and it was closed without resolution. Disappointed.,4.6.0,0,Customer Support Unresponsive
+REV_0089,PayEase UPI,2026-10-11,Hinglish,5,"Ekdum fast UPI transfer hota hai, abhi tak ek bhi payment fail nahi hua. Mast app hai! Mast kaam!",4.6.0,5,Positive Experience & Rewards
+REV_0090,PayEase UPI,2026-10-11,Hinglish,1,"SIM change karne ke baad login hi nahi ho raha, SMS verification baar-baar fail ho raha hai.",4.6.0,9,Login & OTP Failures
+REV_0091,PayEase UPI,2026-10-11,English,2,Bank server error keeps popping up even when other UPI apps work fine. Using on Android.,4.5.2,0,Payment & Refund Delays
+REV_0092,PayEase UPI,2026-10-12,Hindi,1,"लेटेस्ट अपडेट के बाद ऐप बिल्कुल बेकार हो गया है, पेमेंट के बीच में क्रैश हो जाता है। उम्मीद है टीम इसे सुधारेगी।",4.7.1,2,App Crashes & Freezing
+REV_0093,PayEase UPI,2026-10-12,Hindi,2,"अपडेट के बाद फिंगरप्रिंट लॉक काम नहीं कर रहा है, बार-बार पिन डालना पड़ता है। धन्यवाद।",4.5.2,1,Login & OTP Failures
+REV_0094,PayEase UPI,2026-10-12,English,1,App hangs badly on Android 14 whenever switching back from another app. Thanks.,4.6.0,58,App Crashes & Freezing
+REV_0095,PayEase UPI,2026-10-12,English,1,Cannot log back in after changing my SIM card. SMS verification fails every single time. Please fix urgently.,4.6.0,58,Login & OTP Failures
+REV_0096,PayEase UPI,2026-10-13,English,3,Too many loan ads and scratch card pop-ups blocking the Scan & Pay button. Please fix urgently.,4.6.0,0,UI Clutter & Battery Drain
+REV_0097,PayEase UPI,2026-10-13,Hinglish,3,Home screen pe itne saare loan ads aur popups bhar diye hain ki Scan & Pay button hi chup jata hai. Jaldi fix karo bhai.,4.6.0,12,UI Clutter & Battery Drain
+REV_0098,PayEase UPI,2026-10-13,Hindi,1,सपोर्ट चैट में सिर्फ एक बेकार बॉट है जो एक ही जवाब दोहराता है। किसी इंसान से बात करना नामुमकिन है। धन्यवाद।,4.7.3,1,Customer Support Unresponsive
+REV_0099,PayEase UPI,2026-10-14,Hindi,1,ओटीपी 10 मिनट बाद आता है जब तक सेशन एक्सपायर हो चुका होता है। उम्मीद है टीम इसे सुधारेगी।,4.7.3,0,Login & OTP Failures
+REV_0100,PayEase UPI,2026-10-14,English,1,AutoPay deducted twice this month for my electricity bill. Terrible payment handling. Thanks.,4.7.3,2,Payment & Refund Delays
+REV_0101,PayEase UPI,2026-10-14,English,1,Cannot log back in after changing my SIM card. SMS verification fails every single time. Hope team sees this.,4.7.3,0,Login & OTP Failures
+REV_0102,PayEase UPI,2026-10-14,Hinglish,2,"Splash screen pe hi app freeze ho jata hai, force stop karke dubara kholna padta hai. Next update mein sudharo please.",4.6.0,5,App Crashes & Freezing
+REV_0103,PayEase UPI,2026-10-14,English,2,Bank server error keeps popping up even when other UPI apps work fine. Hope team sees this.,4.5.2,28,Payment & Refund Delays
+REV_0104,PayEase UPI,2026-10-15,Hindi,2,बाकी ऐप्स सही चल रहे हैं पर इसमें बार-बार बैंक सर्वर एरर दिखाता है। धन्यवाद।,4.7.1,2,Payment & Refund Delays
+REV_0105,PayEase UPI,2026-10-15,English,3,App drains 18% battery in the background even when I barely open it. Thanks.,4.5.2,0,UI Clutter & Battery Drain
+REV_0106,PayEase UPI,2026-10-15,Hinglish,2,QR scan karne mein itna time lagta hai aur end mein payment failed dikha deta hai. Jaldi fix karo bhai.,4.5.2,0,Payment & Refund Delays
+REV_0107,PayEase UPI,2026-10-15,Hindi,5,साफ इंटरफ़ेस और समय पर बिल पेमेंट रिमाइंडर। रोज़मर्रा के पेमेंट के लिए सबसे अच्छा ऐप। धन्यवाद।,4.7.1,0,Positive Experience & Rewards
+REV_0108,PayEase UPI,2026-10-15,Hinglish,1,"Ekdam bekaar update hai, payment ke beech mein app band ho jata hai. Bohot irritating hai.",4.7.1,0,App Crashes & Freezing
+REV_0109,PayEase UPI,2026-10-15,Hinglish,2,"Customer care ka koi response nahi aata, email aur chat dono bekaar hain. Jaldi fix karo bhai.",4.5.2,1,Customer Support Unresponsive
+REV_0110,PayEase UPI,2026-10-15,Hindi,2,शाम के समय यूपीआई पेमेंट प्रोसेसिंग पर ही अटक जाता है। बहुत निराशा हुई।,4.7.3,0,Payment & Refund Delays
+REV_0111,PayEase UPI,2026-10-15,Hindi,2,शुरुआती स्क्रीन पर ही ऐप फ्रीज हो जाता है। पेमेंट करने के लिए दो बार बंद करके चालू करना पड़ता है। उम्मीद है टीम इसे सुधारेगी।,4.7.3,5,App Crashes & Freezing
+REV_0112,PayEase UPI,2026-10-15,English,1,App hangs badly on Android 14 whenever switching back from another app. Disappointed.,4.7.1,0,App Crashes & Freezing
+REV_0113,PayEase UPI,2026-10-15,Hinglish,1,"Transaction fail hone ke baad refund aane mein 3 din lag gaye, bohot tension hoti hai.",4.7.1,1,Payment & Refund Delays
+REV_0114,PayEase UPI,2026-10-15,Hindi,2,कोई हेल्पलाइन नंबर नहीं है और ईमेल का कभी जवाब नहीं आता। कृपया जल्दी ठीक करें।,4.7.3,0,Customer Support Unresponsive
+REV_0115,PayEase UPI,2026-10-15,English,1,AutoPay deducted twice this month for my electricity bill. Terrible payment handling. Please fix urgently.,4.7.3,10,Payment & Refund Delays
+REV_0116,PayEase UPI,2026-10-16,English,1,OTP arrives after 10 minutes when the session has already expired. Disappointed.,4.7.1,2,Login & OTP Failures
+REV_0117,PayEase UPI,2026-10-16,English,1,Unusable after the latest patch. Keeps crashing mid-payment! Please fix urgently.,4.7.3,31,App Crashes & Freezing
+REV_0118,PayEase UPI,2026-10-16,Hindi,2,शुरुआती स्क्रीन पर ही ऐप फ्रीज हो जाता है। पेमेंट करने के लिए दो बार बंद करके चालू करना पड़ता है। उम्मीद है टीम इसे सुधारेगी।,4.7.1,5,App Crashes & Freezing
+REV_0119,PayEase UPI,2026-10-16,Hindi,2,शाम के समय यूपीआई पेमेंट प्रोसेसिंग पर ही अटक जाता है। कृपया जल्दी ठीक करें।,4.5.2,0,Payment & Refund Delays
+REV_0120,PayEase UPI,2026-10-16,English,1,AutoPay deducted twice this month for my electricity bill. Terrible payment handling. Using on Android.,4.7.3,1,Payment & Refund Delays
+REV_0121,PayEase UPI,2026-10-17,Hindi,2,कोई हेल्पलाइन नंबर नहीं है और ईमेल का कभी जवाब नहीं आता। बहुत निराशा हुई।,4.7.3,0,Customer Support Unresponsive
+REV_0122,PayEase UPI,2026-10-17,Hindi,4,स्थानीय दुकानों पर बढ़िया काम करता है और मोबाइल रिचार्ज पर अच्छे कैशबैक वाउचर मिलते हैं। बहुत बढ़िया।,4.6.0,0,Positive Experience & Rewards
+REV_0123,PayEase UPI,2026-10-17,Hinglish,2,"Customer care ka koi response nahi aata, email aur chat dono bekaar hain. Bohot irritating hai.",4.7.3,0,Customer Support Unresponsive
+REV_0124,PayEase UPI,2026-10-17,English,2,App freezes completely on the splash screen. Have to force close it twice just to pay. Disappointed.,4.5.2,28,App Crashes & Freezing
+REV_0125,PayEase UPI,2026-10-17,Hinglish,1,Phone mein PayEase UPI bohot hang kar raha hai pichle ek hafte se. Next update mein sudharo please.,4.6.0,2,App Crashes & Freezing
+REV_0126,PayEase UPI,2026-10-18,Hindi,4,स्थानीय दुकानों पर बढ़िया काम करता है और मोबाइल रिचार्ज पर अच्छे कैशबैक वाउचर मिलते हैं।,4.7.3,0,Positive Experience & Rewards
+REV_0127,PayEase UPI,2026-10-18,Hinglish,2,"Customer care ka koi response nahi aata, email aur chat dono bekaar hain. Bohot irritating hai.",4.7.3,45,Customer Support Unresponsive
+REV_0128,PayEase UPI,2026-10-18,English,1,AutoPay deducted twice this month for my electricity bill. Terrible payment handling. Using on Android.,4.7.1,28,Payment & Refund Delays
+REV_0129,PayEase UPI,2026-10-18,English,3,App drains 18% battery in the background even when I barely open it. Thanks.,4.5.2,2,UI Clutter & Battery Drain
+REV_0130,PayEase UPI,2026-10-18,English,2,UPI payment gets stuck on processing screen every evening during peak hours. Please fix urgently.,4.5.2,1,Payment & Refund Delays
+REV_0131,PayEase UPI,2026-10-18,Hinglish,5,"Ekdum fast UPI transfer hota hai, abhi tak ek bhi payment fail nahi hua. Mast app hai! Mast kaam!",4.5.2,0,Positive Experience & Rewards
+REV_0132,PayEase UPI,2026-10-18,Hinglish,2,"5 din pehle ticket raise kiya tha stuck payment ke liye, bina solve kiye close kar diya. Thanks team.",4.5.2,5,Customer Support Unresponsive
+REV_0133,PayEase UPI,2026-10-19,Hindi,2,"अपडेट के बाद फिंगरप्रिंट लॉक काम नहीं कर रहा है, बार-बार पिन डालना पड़ता है।",4.7.1,2,Login & OTP Failures
+REV_0134,PayEase UPI,2026-10-19,Hindi,2,शुरुआती स्क्रीन पर ही ऐप फ्रीज हो जाता है। पेमेंट करने के लिए दो बार बंद करके चालू करना पड़ता है।,4.6.0,0,App Crashes & Freezing
+REV_0135,PayEase UPI,2026-10-19,English,3,App drains 18% battery in the background even when I barely open it. Using on Android.,4.5.2,0,UI Clutter & Battery Drain
+REV_0136,PayEase UPI,2026-10-19,English,2,Screen goes blank white whenever I try to check my bank balance. Please fix urgently.,4.7.1,0,App Crashes & Freezing
+REV_0137,PayEase UPI,2026-10-19,Hindi,2,फंसे हुए रिफंड के लिए 5 दिन पहले शिकायत की थी और बिना समाधान के टिकट बंद कर दिया गया। बहुत निराशा हुई।,4.7.1,0,Customer Support Unresponsive
+REV_0138,PayEase UPI,2026-10-19,Hindi,1,सिम कार्ड बदलने के बाद लॉगिन नहीं हो पा रहा है। हर बार एसएमएस वेरिफिकेशन फेल हो जाता है। उम्मीद है टीम इसे सुधारेगी।,4.7.3,11,Login & OTP Failures
+REV_0139,PayEase UPI,2026-10-19,Hinglish,5,"Daily use ke liye best app hai, bill reminders aur split expense feature kaafi helpful hai.",4.5.2,1,Positive Experience & Rewards
+REV_0140,PayEase UPI,2026-10-19,Hindi,1,सिम कार्ड बदलने के बाद लॉगिन नहीं हो पा रहा है। हर बार एसएमएस वेरिफिकेशन फेल हो जाता है। बहुत निराशा हुई।,4.7.1,0,Login & OTP Failures
+REV_0141,PayEase UPI,2026-10-20,English,1,Unusable after the latest patch. Keeps crashing mid-payment! Hope team sees this.,4.7.1,2,App Crashes & Freezing
+REV_0142,PayEase UPI,2026-10-20,English,1,"Ever since the v4.8 update, PayEase UPI crashes immediately when I tap on transaction history. Disappointed.",4.7.1,22,App Crashes & Freezing
+REV_0143,PayEase UPI,2026-10-20,English,1,Failed transaction took 72 hours to refund. Very stressful when paying bills. Hope team sees this.,4.7.1,0,Payment & Refund Delays
+REV_0144,PayEase UPI,2026-10-20,English,2,Bank server error keeps popping up even when other UPI apps work fine. Please fix urgently.,4.7.1,1,Payment & Refund Delays
+REV_0145,PayEase UPI,2026-10-20,English,1,Support chat is just a useless bot that loops the same answers. Impossible to reach a human.,4.6.0,12,Customer Support Unresponsive
+REV_0146,PayEase UPI,2026-10-21,Hindi,2,फंसे हुए रिफंड के लिए 5 दिन पहले शिकायत की थी और बिना समाधान के टिकट बंद कर दिया गया।,4.5.2,0,Customer Support Unresponsive
+REV_0147,PayEase UPI,2026-10-21,Hinglish,1,"Ekdam bekaar update hai, payment ke beech mein app band ho jata hai. Next update mein sudharo please.",4.6.0,21,App Crashes & Freezing
+REV_0148,PayEase UPI,2026-10-21,Hinglish,2,Har do din mein apne aap logout ho jata hai aur phir se bank verify karna padta hai. Jaldi fix karo bhai.,4.7.1,1,Login & OTP Failures
+REV_0149,PayEase UPI,2026-10-21,English,1,OTP arrives after 10 minutes when the session has already expired. Thanks.,4.6.0,17,Login & OTP Failures
+REV_0150,PayEase UPI,2026-10-21,Hinglish,2,Dusre apps mein UPI mast chal raha hai par PayEase UPI mein hamesha bank server down batata hai. Jaldi fix karo bhai.,4.7.1,28,Payment & Refund Delays
+REV_0151,PayEase UPI,2026-10-22,Hinglish,2,Shaam ke time PayEase UPI pe UPI payment processing pe hi ghumta rehta hai.,4.7.3,45,Payment & Refund Delays
+REV_0152,PayEase UPI,2026-10-22,English,1,Cannot log back in after changing my SIM card. SMS verification fails every single time.,4.6.0,5,Login & OTP Failures
+REV_0153,PayEase UPI,2026-10-22,English,1,Cannot log back in after changing my SIM card. SMS verification fails every single time. Using on Android.,4.5.2,72,Login & OTP Failures
+REV_0154,PayEase UPI,2026-10-23,Hindi,1,बिजली के बिल के लिए दो बार पैसे कट गए। बहुत ही खराब पेमेंट सिस्टम है। बहुत निराशा हुई।,4.6.0,35,Payment & Refund Delays
+REV_0155,PayEase UPI,2026-10-23,Hinglish,1,"SIM change karne ke baad login hi nahi ho raha, SMS verification baar-baar fail ho raha hai. Thanks team.",4.7.3,11,Login & OTP Failures
+REV_0156,PayEase UPI,2026-10-23,Hinglish,2,Bank balance check karne jao toh screen blank white ho jati hai. Thanks team.,4.5.2,5,App Crashes & Freezing
+REV_0157,PayEase UPI,2026-10-23,Hinglish,4,Local shops pe turant scan hota hai aur recharge pe ache cashback offers mil jate hain.,4.7.1,45,Positive Experience & Rewards
+REV_0158,PayEase UPI,2026-10-24,Hindi,1,PayEase UPI से बैंक खाते से पैसे कट गए लेकिन सामने वाले को नहीं मिले। 4 दिन हो गए रिफंड नहीं आया! उम्मीद है टीम इसे सुधारेगी।,4.6.0,1,Payment & Refund Delays
+REV_0159,PayEase UPI,2026-10-24,Hinglish,1,"Ekdam bekaar update hai, payment ke beech mein app band ho jata hai. Thanks team.",4.7.1,21,App Crashes & Freezing
+REV_0160,PayEase UPI,2026-10-24,English,4,Works reliably at local shops and great cashback vouchers on mobile recharges. Great work!,4.6.0,0,Positive Experience & Rewards
+REV_0161,PayEase UPI,2026-10-24,Hindi,2,हर दो दिन में ऐप अपने आप लॉगआउट हो जाता है और फिर से वेरिफिकेशन मांगता है। उम्मीद है टीम इसे सुधारेगी।,4.5.2,1,Login & OTP Failures
+REV_0162,PayEase UPI,2026-10-24,Hindi,1,ओटीपी 10 मिनट बाद आता है जब तक सेशन एक्सपायर हो चुका होता है। बहुत निराशा हुई।,4.6.0,10,Login & OTP Failures
+REV_0163,PayEase UPI,2026-10-25,English,2,App keeps logging me out randomly every two days and asks for device binding again. Please fix urgently.,4.7.3,0,Login & OTP Failures
+REV_0164,PayEase UPI,2026-10-25,Hinglish,2,Bank balance check karne jao toh screen blank white ho jati hai. Jaldi fix karo bhai.,4.7.3,1,App Crashes & Freezing
+REV_0165,PayEase UPI,2026-10-25,Hinglish,1,Electricity bill ke liye double payment deduct ho gaya auto-pay se. Bohot irritating hai.,4.7.3,12,Payment & Refund Delays
+REV_0166,PayEase UPI,2026-10-25,English,1,AutoPay deducted twice this month for my electricity bill. Terrible payment handling.,4.7.1,0,Payment & Refund Delays
+REV_0167,PayEase UPI,2026-10-25,Hinglish,2,Shaam ke time PayEase UPI pe UPI payment processing pe hi ghumta rehta hai.,4.7.3,2,Payment & Refund Delays
+REV_0168,PayEase UPI,2026-10-25,English,1,OTP arrives after 10 minutes when the session has already expired. Hope team sees this.,4.7.1,7,Login & OTP Failures
+REV_0169,PayEase UPI,2026-10-25,Hinglish,1,Phone mein PayEase UPI bohot hang kar raha hai pichle ek hafte se. Bohot irritating hai.,4.7.1,1,App Crashes & Freezing
+REV_0170,PayEase UPI,2026-10-25,Hinglish,2,Bank balance check karne jao toh screen blank white ho jati hai. Jaldi fix karo bhai.,4.7.1,0,App Crashes & Freezing
+REV_0171,PayEase UPI,2026-10-25,Hinglish,1,"SIM change karne ke baad login hi nahi ho raha, SMS verification baar-baar fail ho raha hai. Bohot irritating hai.",4.5.2,5,Login & OTP Failures
+REV_0172,PayEase UPI,2026-10-25,English,2,UPI payment gets stuck on processing screen every evening during peak hours. Please fix urgently.,4.6.0,0,Payment & Refund Delays
+REV_0173,PayEase UPI,2026-10-25,English,1,App hangs badly on Android 14 whenever switching back from another app. Disappointed.,4.6.0,1,App Crashes & Freezing
+REV_0174,PayEase UPI,2026-10-26,Hinglish,1,OTP 10 minute late aata hai jab tak timer khatam ho chuka hota hai.,4.6.0,28,Login & OTP Failures
+REV_0175,PayEase UPI,2026-10-26,Hinglish,1,Latest update ke baad transaction history kholte hi PayEase UPI crash ho jata hai. Bohot irritating hai.,4.6.0,1,App Crashes & Freezing
+REV_0176,PayEase UPI,2026-10-26,English,2,QR scanner takes forever to detect codes and then fails at the PIN screen. Using on Android.,4.7.3,0,Payment & Refund Delays
+REV_0177,PayEase UPI,2026-10-26,English,5,Clean interface and instant bill payment reminders. My go-to daily payment app. Great work!,4.7.1,1,Positive Experience & Rewards
+REV_0178,PayEase UPI,2026-10-26,English,4,Works reliably at local shops and great cashback vouchers on mobile recharges. Keep it up.,4.5.2,0,Positive Experience & Rewards
+REV_0179,PayEase UPI,2026-10-26,Hinglish,1,Latest update ke baad transaction history kholte hi PayEase UPI crash ho jata hai. Next update mein sudharo please.,4.6.0,22,App Crashes & Freezing
+REV_0180,PayEase UPI,2026-10-26,Hindi,3,स्कैन और पे बटन के ऊपर बहुत ज़्यादा लोन के विज्ञापन और पॉप-अप आते हैं। कृपया जल्दी ठीक करें।,4.7.1,0,UI Clutter & Battery Drain
+REV_0181,PayEase UPI,2026-10-27,Hinglish,3,Home screen pe itne saare loan ads aur popups bhar diye hain ki Scan & Pay button hi chup jata hai. Jaldi fix karo bhai.,4.7.1,1,UI Clutter & Battery Drain
+REV_0182,PayEase UPI,2026-10-27,Hindi,2,नया होम स्क्रीन डिजाइन बहुत उलझा हुआ है। रीसेंट कॉन्टैक्ट्स देखने के लिए 4 बार क्लिक करना पड़ता है। उम्मीद है टीम इसे सुधारेगी।,4.7.1,0,UI Clutter & Battery Drain
+REV_0183,PayEase UPI,2026-10-28,Hinglish,1,Phone mein PayEase UPI bohot hang kar raha hai pichle ek hafte se. Next update mein sudharo please.,4.6.0,15,App Crashes & Freezing
+REV_0184,PayEase UPI,2026-10-28,Hindi,2,कोई हेल्पलाइन नंबर नहीं है और ईमेल का कभी जवाब नहीं आता। बहुत निराशा हुई।,4.7.3,5,Customer Support Unresponsive
+REV_0185,PayEase UPI,2026-10-28,English,2,The new home screen redesign is super confusing. Takes 4 clicks just to see recent contacts. Disappointed.,4.7.1,5,UI Clutter & Battery Drain
+REV_0186,PayEase UPI,2026-10-28,English,5,Super fast UPI transfers and zero failed payments for me so far. Love PayEase UPI!,4.6.0,1,Positive Experience & Rewards
+REV_0187,PayEase UPI,2026-10-28,Hinglish,2,Shaam ke time PayEase UPI pe UPI payment processing pe hi ghumta rehta hai. Jaldi fix karo bhai.,4.5.2,5,Payment & Refund Delays
+REV_0188,PayEase UPI,2026-10-28,Hindi,2,नया होम स्क्रीन डिजाइन बहुत उलझा हुआ है। रीसेंट कॉन्टैक्ट्स देखने के लिए 4 बार क्लिक करना पड़ता है। उम्मीद है टीम इसे सुधारेगी।,4.6.0,1,UI Clutter & Battery Drain
+REV_0189,PayEase UPI,2026-10-29,Hindi,5,बहुत ही तेज़ यूपीआई ट्रांसफर और अब तक कोई पेमेंट फेल नहीं हुआ। शानदार ऐप!,4.5.2,45,Positive Experience & Rewards
+REV_0190,PayEase UPI,2026-10-29,Hindi,1,ओटीपी 10 मिनट बाद आता है जब तक सेशन एक्सपायर हो चुका होता है। धन्यवाद।,4.7.3,7,Login & OTP Failures
+REV_0191,PayEase UPI,2026-10-29,English,2,Screen goes blank white whenever I try to check my bank balance. Hope team sees this.,4.7.3,1,App Crashes & Freezing
+REV_0192,PayEase UPI,2026-10-29,Hindi,5,बहुत ही तेज़ यूपीआई ट्रांसफर और अब तक कोई पेमेंट फेल नहीं हुआ। शानदार ऐप!,4.7.3,0,Positive Experience & Rewards
+REV_0193,PayEase UPI,2026-10-29,English,3,Too many loan ads and scratch card pop-ups blocking the Scan & Pay button. Disappointed.,4.7.3,1,UI Clutter & Battery Drain
+REV_0194,PayEase UPI,2026-10-29,Hindi,2,शुरुआती स्क्रीन पर ही ऐप फ्रीज हो जाता है। पेमेंट करने के लिए दो बार बंद करके चालू करना पड़ता है। बहुत निराशा हुई।,4.6.0,1,App Crashes & Freezing
+REV_0195,PayEase UPI,2026-10-30,Hinglish,4,Local shops pe turant scan hota hai aur recharge pe ache cashback offers mil jate hain. Keep it up!,4.6.0,0,Positive Experience & Rewards
+REV_0196,PayEase UPI,2026-10-30,English,1,Unusable after the latest patch. Keeps crashing mid-payment! Please fix urgently.,4.5.2,0,App Crashes & Freezing
+REV_0197,PayEase UPI,2026-10-30,Hindi,1,फेल ट्रांजैक्शन का रिफंड आने में 72 घंटे लग गए। बिल भरते समय बहुत परेशानी होती है। धन्यवाद।,4.6.0,28,Payment & Refund Delays
+REV_0198,PayEase UPI,2026-10-31,English,2,QR scanner takes forever to detect codes and then fails at the PIN screen. Disappointed.,4.5.2,2,Payment & Refund Delays
+REV_0199,PayEase UPI,2026-10-31,English,2,The new home screen redesign is super confusing. Takes 4 clicks just to see recent contacts. Thanks.,4.6.0,0,UI Clutter & Battery Drain
+REV_0200,PayEase UPI,2026-10-31,English,2,"Fingerprint unlock stopped working after update, forcing me to enter PIN repeatedly.",4.7.3,2,Login & OTP Failures
+REV_0201,PayEase UPI,2026-10-31,English,1,Money got debited from my bank account on PayEase UPI but the merchant never received it. Been 4 days with no refund! Hope team sees this.,4.5.2,8,Payment & Refund Delays
+REV_0202,PayEase UPI,2026-11-01,Hinglish,2,QR scan karne mein itna time lagta hai aur end mein payment failed dikha deta hai. Thanks team.,4.6.0,2,Payment & Refund Delays
+REV_0203,PayEase UPI,2026-11-01,Hinglish,2,"5 din pehle ticket raise kiya tha stuck payment ke liye, bina solve kiye close kar diya. Jaldi fix karo bhai.",4.5.2,0,Customer Support Unresponsive
+REV_0204,PayEase UPI,2026-11-01,Hindi,1,PayEase UPI से बैंक खाते से पैसे कट गए लेकिन सामने वाले को नहीं मिले। 4 दिन हो गए रिफंड नहीं आया!,4.7.3,2,Payment & Refund Delays
+REV_0205,PayEase UPI,2026-11-01,English,2,App freezes completely on the splash screen. Have to force close it twice just to pay.,4.5.2,0,App Crashes & Freezing
+REV_0206,PayEase UPI,2026-11-01,Hinglish,2,"Naya UI design bohot confusing hai bhai, pehle wala simple aur fast tha. Bohot irritating hai.",4.7.1,5,UI Clutter & Battery Drain
+REV_0207,PayEase UPI,2026-11-01,Hinglish,5,"Ekdum fast UPI transfer hota hai, abhi tak ek bhi payment fail nahi hua. Mast app hai! Keep it up!",4.6.0,0,Positive Experience & Rewards
+REV_0208,PayEase UPI,2026-11-01,Hinglish,1,"Transaction fail hone ke baad refund aane mein 3 din lag gaye, bohot tension hoti hai. Jaldi fix karo bhai.",4.7.1,5,Payment & Refund Delays
+REV_0209,PayEase UPI,2026-11-01,Hinglish,1,"Transaction fail hone ke baad refund aane mein 3 din lag gaye, bohot tension hoti hai.",4.6.0,39,Payment & Refund Delays
+REV_0210,PayEase UPI,2026-11-02,Hindi,4,स्थानीय दुकानों पर बढ़िया काम करता है और मोबाइल रिचार्ज पर अच्छे कैशबैक वाउचर मिलते हैं। धन्यवाद।,4.6.0,12,Positive Experience & Rewards
+REV_0211,PayEase UPI,2026-11-02,English,1,AutoPay deducted twice this month for my electricity bill. Terrible payment handling.,4.6.0,27,Payment & Refund Delays
+REV_0212,PayEase UPI,2026-11-02,English,1,"Ever since the v4.8 update, PayEase UPI crashes immediately when I tap on transaction history. Please fix urgently.",4.7.3,5,App Crashes & Freezing
+REV_0213,PayEase UPI,2026-11-02,English,2,App freezes completely on the splash screen. Have to force close it twice just to pay. Hope team sees this.,4.7.3,0,App Crashes & Freezing
+REV_0214,PayEase UPI,2026-11-02,English,3,Too many loan ads and scratch card pop-ups blocking the Scan & Pay button.,4.7.3,0,UI Clutter & Battery Drain
+REV_0215,PayEase UPI,2026-11-02,Hindi,2,"अपडेट के बाद फिंगरप्रिंट लॉक काम नहीं कर रहा है, बार-बार पिन डालना पड़ता है। कृपया जल्दी ठीक करें।",4.5.2,1,Login & OTP Failures
+REV_0216,PayEase UPI,2026-11-02,Hinglish,2,"5 din pehle ticket raise kiya tha stuck payment ke liye, bina solve kiye close kar diya. Thanks team.",4.7.3,1,Customer Support Unresponsive
+REV_0217,PayEase UPI,2026-11-03,Hindi,2,बैंक बैलेंस चेक करने पर स्क्रीन पूरी सफेद हो जाती है।,4.7.3,5,App Crashes & Freezing
+REV_0218,PayEase UPI,2026-11-03,Hinglish,2,Shaam ke time PayEase UPI pe UPI payment processing pe hi ghumta rehta hai. Thanks team.,4.6.0,0,Payment & Refund Delays
+REV_0219,PayEase UPI,2026-11-03,Hindi,2,फंसे हुए रिफंड के लिए 5 दिन पहले शिकायत की थी और बिना समाधान के टिकट बंद कर दिया गया। उम्मीद है टीम इसे सुधारेगी।,4.7.1,0,Customer Support Unresponsive
+REV_0220,PayEase UPI,2026-11-03,English,2,Bank server error keeps popping up even when other UPI apps work fine. Please fix urgently.,4.5.2,0,Payment & Refund Delays
+REV_0221,PayEase UPI,2026-11-03,Hinglish,5,"Daily use ke liye best app hai, bill reminders aur split expense feature kaafi helpful hai.",4.5.2,1,Positive Experience & Rewards
+REV_0222,PayEase UPI,2026-11-03,English,1,OTP arrives after 10 minutes when the session has already expired. Hope team sees this.,4.6.0,9,Login & OTP Failures
+REV_0223,PayEase UPI,2026-11-03,English,2,Raised a complaint ticket 5 days ago for a stuck refund and it was closed without resolution.,4.5.2,0,Customer Support Unresponsive
+REV_0224,PayEase UPI,2026-11-03,Hinglish,1,"Support chat mein bas useless bot laga rakha hai, kisi real agent se baat hi nahi hoti. Bohot irritating hai.",4.5.2,2,Customer Support Unresponsive
+REV_0225,PayEase UPI,2026-11-04,Hindi,5,साफ इंटरफ़ेस और समय पर बिल पेमेंट रिमाइंडर। रोज़मर्रा के पेमेंट के लिए सबसे अच्छा ऐप।,4.7.3,0,Positive Experience & Rewards
+REV_0226,PayEase UPI,2026-11-04,English,1,AutoPay deducted twice this month for my electricity bill. Terrible payment handling. Please fix urgently.,4.5.2,0,Payment & Refund Delays
+REV_0227,PayEase UPI,2026-11-04,Hinglish,3,Home screen pe itne saare loan ads aur popups bhar diye hain ki Scan & Pay button hi chup jata hai. Thanks team.,4.6.0,0,UI Clutter & Battery Drain
+REV_0228,PayEase UPI,2026-11-04,English,2,Raised a complaint ticket 5 days ago for a stuck refund and it was closed without resolution. Disappointed.,4.7.1,1,Customer Support Unresponsive
+REV_0229,PayEase UPI,2026-11-04,Hinglish,2,Har do din mein apne aap logout ho jata hai aur phir se bank verify karna padta hai.,4.5.2,0,Login & OTP Failures
+REV_0230,PayEase UPI,2026-11-04,English,1,App hangs badly on Android 14 whenever switching back from another app.,4.7.3,1,App Crashes & Freezing
+REV_0231,PayEase UPI,2026-11-04,Hindi,1,दूसरे ऐप से वापस आने पर PayEase UPI बहुत ज़्यादा हैंग होता है। कृपया जल्दी ठीक करें।,4.7.3,0,App Crashes & Freezing
+REV_0232,PayEase UPI,2026-11-05,English,5,Clean interface and instant bill payment reminders. My go-to daily payment app. Great work!,4.6.0,0,Positive Experience & Rewards
+REV_0233,PayEase UPI,2026-11-05,English,2,Screen goes blank white whenever I try to check my bank balance. Thanks.,4.7.1,0,App Crashes & Freezing
+REV_0234,PayEase UPI,2026-11-05,English,1,Cannot log back in after changing my SIM card. SMS verification fails every single time. Please fix urgently.,4.7.3,0,Login & OTP Failures
+REV_0235,PayEase UPI,2026-11-05,Hindi,1,सपोर्ट चैट में सिर्फ एक बेकार बॉट है जो एक ही जवाब दोहराता है। किसी इंसान से बात करना नामुमकिन है। उम्मीद है टीम इसे सुधारेगी।,4.6.0,23,Customer Support Unresponsive
+REV_0236,PayEase UPI,2026-11-05,Hinglish,3,Background mein battery bohot zyada drain karta hai yeh app.,4.7.3,0,UI Clutter & Battery Drain
+REV_0237,PayEase UPI,2026-11-05,English,2,The new home screen redesign is super confusing. Takes 4 clicks just to see recent contacts. Hope team sees this.,4.6.0,0,UI Clutter & Battery Drain
+REV_0238,PayEase UPI,2026-11-05,Hindi,1,सपोर्ट चैट में सिर्फ एक बेकार बॉट है जो एक ही जवाब दोहराता है। किसी इंसान से बात करना नामुमकिन है। बहुत निराशा हुई।,4.7.3,1,Customer Support Unresponsive
+REV_0239,PayEase UPI,2026-11-05,Hindi,3,"ऐप बैकग्राउंड में बहुत ज़्यादा बैटरी खर्च करता है, भले ही इसे कम इस्तेमाल करें। उम्मीद है टीम इसे सुधारेगी।",4.7.1,0,UI Clutter & Battery Drain
+REV_0240,PayEase UPI,2026-11-06,Hinglish,2,"5 din pehle ticket raise kiya tha stuck payment ke liye, bina solve kiye close kar diya. Thanks team.",4.5.2,5,Customer Support Unresponsive
+REV_0241,PayEase UPI,2026-11-06,Hindi,5,बहुत ही तेज़ यूपीआई ट्रांसफर और अब तक कोई पेमेंट फेल नहीं हुआ। शानदार ऐप! बहुत बढ़िया।,4.7.3,12,Positive Experience & Rewards
+REV_0242,PayEase UPI,2026-11-06,English,2,App keeps logging me out randomly every two days and asks for device binding again. Hope team sees this.,4.7.3,5,Login & OTP Failures
+REV_0243,PayEase UPI,2026-11-06,Hinglish,1,Electricity bill ke liye double payment deduct ho gaya auto-pay se.,4.7.3,29,Payment & Refund Delays
+REV_0244,PayEase UPI,2026-11-07,English,2,UPI payment gets stuck on processing screen every evening during peak hours. Using on Android.,4.7.3,0,Payment & Refund Delays
+REV_0245,PayEase UPI,2026-11-07,Hinglish,2,Bank balance check karne jao toh screen blank white ho jati hai. Bohot irritating hai.,4.7.3,12,App Crashes & Freezing
+REV_0246,PayEase UPI,2026-11-07,Hinglish,4,Local shops pe turant scan hota hai aur recharge pe ache cashback offers mil jate hain. Keep it up!,4.7.3,2,Positive Experience & Rewards
+REV_0247,PayEase UPI,2026-11-07,English,2,App keeps logging me out randomly every two days and asks for device binding again. Thanks.,4.5.2,2,Login & OTP Failures
+REV_0248,PayEase UPI,2026-11-07,English,2,App keeps logging me out randomly every two days and asks for device binding again.,4.5.2,0,Login & OTP Failures
+REV_0249,PayEase UPI,2026-11-07,English,4,Works reliably at local shops and great cashback vouchers on mobile recharges.,4.7.3,1,Positive Experience & Rewards
+REV_0250,PayEase UPI,2026-11-07,English,2,App freezes completely on the splash screen. Have to force close it twice just to pay.,4.5.2,0,App Crashes & Freezing
+REV_0251,PayEase UPI,2026-11-07,English,2,No phone helpline number available and email support never replies. Using on Android.,4.6.0,28,Customer Support Unresponsive
+REV_0252,PayEase UPI,2026-11-07,Hinglish,1,"Ekdam bekaar update hai, payment ke beech mein app band ho jata hai. Thanks team.",4.6.0,5,App Crashes & Freezing
+REV_0253,PayEase UPI,2026-11-07,English,2,Bank server error keeps popping up even when other UPI apps work fine. Hope team sees this.,4.5.2,2,Payment & Refund Delays
+REV_0254,PayEase UPI,2026-11-07,English,1,Failed transaction took 72 hours to refund. Very stressful when paying bills. Disappointed.,4.6.0,14,Payment & Refund Delays
+REV_0255,PayEase UPI,2026-11-08,Hinglish,1,"SIM change karne ke baad login hi nahi ho raha, SMS verification baar-baar fail ho raha hai. Next update mein sudharo please.",4.7.1,7,Login & OTP Failures
+REV_0256,PayEase UPI,2026-11-08,Hinglish,1,"Transaction fail hone ke baad refund aane mein 3 din lag gaye, bohot tension hoti hai. Jaldi fix karo bhai.",4.7.3,0,Payment & Refund Delays
+REV_0257,PayEase UPI,2026-11-08,Hindi,2,नया होम स्क्रीन डिजाइन बहुत उलझा हुआ है। रीसेंट कॉन्टैक्ट्स देखने के लिए 4 बार क्लिक करना पड़ता है। बहुत निराशा हुई।,4.7.1,5,UI Clutter & Battery Drain
+REV_0258,PayEase UPI,2026-11-08,English,2,"Fingerprint unlock stopped working after update, forcing me to enter PIN repeatedly. Hope team sees this.",4.7.1,1,Login & OTP Failures
+REV_0259,PayEase UPI,2026-11-09,Hinglish,2,"Naya UI design bohot confusing hai bhai, pehle wala simple aur fast tha. Next update mein sudharo please.",4.5.2,0,UI Clutter & Battery Drain
+REV_0260,PayEase UPI,2026-11-09,Hindi,2,शाम के समय यूपीआई पेमेंट प्रोसेसिंग पर ही अटक जाता है। कृपया जल्दी ठीक करें।,4.7.3,0,Payment & Refund Delays
+REV_0261,PayEase UPI,2026-11-09,English,2,QR scanner takes forever to detect codes and then fails at the PIN screen. Disappointed.,4.6.0,0,Payment & Refund Delays
+REV_0262,PayEase UPI,2026-11-09,Hinglish,1,Latest update ke baad transaction history kholte hi PayEase UPI crash ho jata hai. Bohot irritating hai.,4.6.0,0,App Crashes & Freezing
+REV_0263,PayEase UPI,2026-11-09,Hindi,2,बाकी ऐप्स सही चल रहे हैं पर इसमें बार-बार बैंक सर्वर एरर दिखाता है। बहुत निराशा हुई।,4.5.2,0,Payment & Refund Delays
+REV_0264,PayEase UPI,2026-11-10,Hindi,2,शाम के समय यूपीआई पेमेंट प्रोसेसिंग पर ही अटक जाता है। बहुत निराशा हुई।,4.7.1,0,Payment & Refund Delays
+REV_0265,PayEase UPI,2026-11-10,Hinglish,2,Bank balance check karne jao toh screen blank white ho jati hai. Bohot irritating hai.,4.7.1,2,App Crashes & Freezing
+REV_0266,PayEase UPI,2026-11-10,Hinglish,2,Bank balance check karne jao toh screen blank white ho jati hai. Thanks team.,4.6.0,1,App Crashes & Freezing
+REV_0267,PayEase UPI,2026-11-10,English,2,UPI payment gets stuck on processing screen every evening during peak hours. Using on Android.,4.6.0,0,Payment & Refund Delays
+REV_0268,PayEase UPI,2026-11-10,Hindi,2,कोई हेल्पलाइन नंबर नहीं है और ईमेल का कभी जवाब नहीं आता। कृपया जल्दी ठीक करें।,4.6.0,2,Customer Support Unresponsive
+REV_0269,PayEase UPI,2026-11-10,Hindi,1,दूसरे ऐप से वापस आने पर PayEase UPI बहुत ज़्यादा हैंग होता है। उम्मीद है टीम इसे सुधारेगी।,4.5.2,0,App Crashes & Freezing
+REV_0270,PayEase UPI,2026-11-10,Hindi,1,"लेटेस्ट अपडेट के बाद ऐप बिल्कुल बेकार हो गया है, पेमेंट के बीच में क्रैश हो जाता है। उम्मीद है टीम इसे सुधारेगी।",4.7.3,5,App Crashes & Freezing
+REV_0271,PayEase UPI,2026-11-11,Hindi,2,क्यूआर कोड स्कैन होने में बहुत समय लगता है और पिन डालने पर पेमेंट फेल हो जाता है। कृपया जल्दी ठीक करें।,4.7.1,1,Payment & Refund Delays
+REV_0272,PayEase UPI,2026-11-11,Hindi,5,बहुत ही तेज़ यूपीआई ट्रांसफर और अब तक कोई पेमेंट फेल नहीं हुआ। शानदार ऐप! धन्यवाद।,4.5.2,2,Positive Experience & Rewards
+REV_0273,PayEase UPI,2026-11-11,Hinglish,1,Phone mein PayEase UPI bohot hang kar raha hai pichle ek hafte se. Thanks team.,4.7.1,15,App Crashes & Freezing
+REV_0274,PayEase UPI,2026-11-11,Hindi,2,शाम के समय यूपीआई पेमेंट प्रोसेसिंग पर ही अटक जाता है। बहुत निराशा हुई।,4.5.2,0,Payment & Refund Delays
+REV_0275,PayEase UPI,2026-11-12,Hinglish,2,Update ke baad fingerprint lock kaam nahi kar raha PayEase UPI mein.,4.5.2,0,Login & OTP Failures
+REV_0276,PayEase UPI,2026-11-12,English,2,QR scanner takes forever to detect codes and then fails at the PIN screen.,4.5.2,2,Payment & Refund Delays
+REV_0277,PayEase UPI,2026-11-12,English,1,App hangs badly on Android 14 whenever switching back from another app.,4.7.1,19,App Crashes & Freezing
+REV_0278,PayEase UPI,2026-11-12,Hinglish,1,Phone mein PayEase UPI bohot hang kar raha hai pichle ek hafte se.,4.6.0,0,App Crashes & Freezing
+REV_0279,PayEase UPI,2026-11-12,English,1,"Ever since the v4.8 update, PayEase UPI crashes immediately when I tap on transaction history.",4.7.3,22,App Crashes & Freezing
+REV_0280,PayEase UPI,2026-11-13,Hindi,4,स्थानीय दुकानों पर बढ़िया काम करता है और मोबाइल रिचार्ज पर अच्छे कैशबैक वाउचर मिलते हैं।,4.5.2,45,Positive Experience & Rewards
+REV_0281,PayEase UPI,2026-11-13,Hinglish,1,"SIM change karne ke baad login hi nahi ho raha, SMS verification baar-baar fail ho raha hai. Bohot irritating hai.",4.7.3,0,Login & OTP Failures
+REV_0282,PayEase UPI,2026-11-13,Hindi,1,ओटीपी 10 मिनट बाद आता है जब तक सेशन एक्सपायर हो चुका होता है। कृपया जल्दी ठीक करें।,4.7.3,1,Login & OTP Failures
+REV_0283,PayEase UPI,2026-11-13,English,3,Too many loan ads and scratch card pop-ups blocking the Scan & Pay button. Please fix urgently.,4.7.1,0,UI Clutter & Battery Drain
+REV_0284,PayEase UPI,2026-11-13,Hindi,2,फंसे हुए रिफंड के लिए 5 दिन पहले शिकायत की थी और बिना समाधान के टिकट बंद कर दिया गया। धन्यवाद।,4.5.2,0,Customer Support Unresponsive
+REV_0285,PayEase UPI,2026-11-13,Hinglish,1,Phone mein PayEase UPI bohot hang kar raha hai pichle ek hafte se.,4.7.1,2,App Crashes & Freezing
+REV_0286,PayEase UPI,2026-11-13,Hinglish,5,"Ekdum fast UPI transfer hota hai, abhi tak ek bhi payment fail nahi hua. Mast app hai! Mast kaam!",4.7.3,5,Positive Experience & Rewards
+REV_0287,PayEase UPI,2026-11-14,Hindi,1,सिम कार्ड बदलने के बाद लॉगिन नहीं हो पा रहा है। हर बार एसएमएस वेरिफिकेशन फेल हो जाता है। बहुत निराशा हुई।,4.7.1,5,Login & OTP Failures
+REV_0288,PayEase UPI,2026-11-14,Hindi,2,फंसे हुए रिफंड के लिए 5 दिन पहले शिकायत की थी और बिना समाधान के टिकट बंद कर दिया गया। कृपया जल्दी ठीक करें।,4.7.1,5,Customer Support Unresponsive
+REV_0289,PayEase UPI,2026-11-15,Hinglish,2,Dusre apps mein UPI mast chal raha hai par PayEase UPI mein hamesha bank server down batata hai. Jaldi fix karo bhai.,4.6.0,5,Payment & Refund Delays
+REV_0290,PayEase UPI,2026-11-15,English,3,Too many loan ads and scratch card pop-ups blocking the Scan & Pay button. Disappointed.,4.7.1,1,UI Clutter & Battery Drain
+REV_0291,PayEase UPI,2026-11-15,Hinglish,1,"Ekdam bekaar update hai, payment ke beech mein app band ho jata hai. Jaldi fix karo bhai.",4.6.0,12,App Crashes & Freezing
+REV_0292,PayEase UPI,2026-11-16,Hinglish,2,Dusre apps mein UPI mast chal raha hai par PayEase UPI mein hamesha bank server down batata hai. Jaldi fix karo bhai.,4.6.0,1,Payment & Refund Delays
+REV_0293,PayEase UPI,2026-11-16,Hinglish,1,OTP 10 minute late aata hai jab tak timer khatam ho chuka hota hai. Bohot irritating hai.,4.7.3,17,Login & OTP Failures
+REV_0294,PayEase UPI,2026-11-16,English,5,Clean interface and instant bill payment reminders. My go-to daily payment app. Great work!,4.5.2,0,Positive Experience & Rewards
+REV_0295,PayEase UPI,2026-11-16,Hinglish,4,Local shops pe turant scan hota hai aur recharge pe ache cashback offers mil jate hain.,4.7.1,2,Positive Experience & Rewards
+REV_0296,PayEase UPI,2026-11-16,English,2,The new home screen redesign is super confusing. Takes 4 clicks just to see recent contacts. Thanks.,4.7.1,5,UI Clutter & Battery Drain
+REV_0297,PayEase UPI,2026-11-17,English,2,App freezes completely on the splash screen. Have to force close it twice just to pay. Please fix urgently.,4.7.3,0,App Crashes & Freezing
+REV_0298,PayEase UPI,2026-11-17,Hinglish,1,"Bhai bank se paise kat gaye par receiver ko nahi mile, 4 din se refund atka hua hai. Bohot irritating hai.",4.7.3,0,Payment & Refund Delays
+REV_0299,PayEase UPI,2026-11-17,English,1,Cannot log back in after changing my SIM card. SMS verification fails every single time. Thanks.,4.6.0,0,Login & OTP Failures
+REV_0300,PayEase UPI,2026-11-17,English,2,Bank server error keeps popping up even when other UPI apps work fine. Thanks.,4.5.2,1,Payment & Refund Delays
+REV_0301,PayEase UPI,2026-11-17,Hinglish,2,"Customer care ka koi response nahi aata, email aur chat dono bekaar hain. Next update mein sudharo please.",4.5.2,0,Customer Support Unresponsive
+REV_0302,PayEase UPI,2026-11-17,English,1,AutoPay deducted twice this month for my electricity bill. Terrible payment handling. Please fix urgently.,4.5.2,0,Payment & Refund Delays
+REV_0303,PayEase UPI,2026-11-18,Hindi,1,बिजली के बिल के लिए दो बार पैसे कट गए। बहुत ही खराब पेमेंट सिस्टम है। कृपया जल्दी ठीक करें।,4.7.1,28,Payment & Refund Delays
+REV_0304,PayEase UPI,2026-11-18,Hindi,1,"लेटेस्ट अपडेट के बाद ऐप बिल्कुल बेकार हो गया है, पेमेंट के बीच में क्रैश हो जाता है। कृपया जल्दी ठीक करें।",4.5.2,2,App Crashes & Freezing
+REV_0305,PayEase UPI,2026-11-18,English,4,Works reliably at local shops and great cashback vouchers on mobile recharges.,4.7.1,1,Positive Experience & Rewards
+REV_0306,PayEase UPI,2026-11-18,Hindi,1,दूसरे ऐप से वापस आने पर PayEase UPI बहुत ज़्यादा हैंग होता है। बहुत निराशा हुई।,4.6.0,0,App Crashes & Freezing
+REV_0307,PayEase UPI,2026-11-19,English,2,QR scanner takes forever to detect codes and then fails at the PIN screen. Please fix urgently.,4.7.3,0,Payment & Refund Delays
+REV_0308,PayEase UPI,2026-11-19,English,1,"Ever since the v4.8 update, PayEase UPI crashes immediately when I tap on transaction history. Using on Android.",4.5.2,12,App Crashes & Freezing
+REV_0309,PayEase UPI,2026-11-19,English,1,Money got debited from my bank account on PayEase UPI but the merchant never received it. Been 4 days with no refund! Please fix urgently.,4.6.0,5,Payment & Refund Delays
+REV_0310,PayEase UPI,2026-11-19,Hindi,2,शाम के समय यूपीआई पेमेंट प्रोसेसिंग पर ही अटक जाता है।,4.7.1,1,Payment & Refund Delays
+REV_0311,PayEase UPI,2026-11-19,Hindi,5,साफ इंटरफ़ेस और समय पर बिल पेमेंट रिमाइंडर। रोज़मर्रा के पेमेंट के लिए सबसे अच्छा ऐप।,4.5.2,0,Positive Experience & Rewards
+REV_0312,PayEase UPI,2026-11-19,Hindi,1,नए अपडेट के बाद ट्रांजैक्शन हिस्ट्री खोलते ही PayEase UPI तुरंत क्रैश हो जाता है।,4.6.0,0,App Crashes & Freezing
+REV_0313,PayEase UPI,2026-11-20,English,1,Money got debited from my bank account on PayEase UPI but the merchant never received it. Been 4 days with no refund! Hope team sees this.,4.5.2,13,Payment & Refund Delays
+REV_0314,PayEase UPI,2026-11-20,Hinglish,4,Local shops pe turant scan hota hai aur recharge pe ache cashback offers mil jate hain.,4.5.2,1,Positive Experience & Rewards
+REV_0315,PayEase UPI,2026-11-20,English,2,QR scanner takes forever to detect codes and then fails at the PIN screen. Disappointed.,4.7.3,0,Payment & Refund Delays
+REV_0316,PayEase UPI,2026-11-20,Hindi,2,नया होम स्क्रीन डिजाइन बहुत उलझा हुआ है। रीसेंट कॉन्टैक्ट्स देखने के लिए 4 बार क्लिक करना पड़ता है। उम्मीद है टीम इसे सुधारेगी।,4.6.0,0,UI Clutter & Battery Drain
+REV_0317,PayEase UPI,2026-11-20,Hinglish,1,Latest update ke baad transaction history kholte hi PayEase UPI crash ho jata hai. Jaldi fix karo bhai.,4.5.2,12,App Crashes & Freezing
+REV_0318,PayEase UPI,2026-11-20,English,2,The new home screen redesign is super confusing. Takes 4 clicks just to see recent contacts. Thanks.,4.5.2,2,UI Clutter & Battery Drain
+REV_0319,PayEase UPI,2026-11-21,English,2,Raised a complaint ticket 5 days ago for a stuck refund and it was closed without resolution. Hope team sees this.,4.5.2,1,Customer Support Unresponsive
+REV_0320,PayEase UPI,2026-11-21,Hinglish,5,"Daily use ke liye best app hai, bill reminders aur split expense feature kaafi helpful hai.",4.7.1,2,Positive Experience & Rewards
+REV_0321,PayEase UPI,2026-11-21,English,2,QR scanner takes forever to detect codes and then fails at the PIN screen. Thanks.,4.7.1,1,Payment & Refund Delays
+REV_0322,PayEase UPI,2026-11-21,English,2,The new home screen redesign is super confusing. Takes 4 clicks just to see recent contacts. Please fix urgently.,4.6.0,0,UI Clutter & Battery Drain
+REV_0323,PayEase UPI,2026-11-22,Hindi,2,बैंक बैलेंस चेक करने पर स्क्रीन पूरी सफेद हो जाती है। बहुत निराशा हुई।,4.5.2,2,App Crashes & Freezing
+REV_0324,PayEase UPI,2026-11-22,Hindi,1,PayEase UPI से बैंक खाते से पैसे कट गए लेकिन सामने वाले को नहीं मिले। 4 दिन हो गए रिफंड नहीं आया! धन्यवाद।,4.7.3,27,Payment & Refund Delays
+REV_0325,PayEase UPI,2026-11-22,Hinglish,1,"Ekdam bekaar update hai, payment ke beech mein app band ho jata hai.",4.5.2,0,App Crashes & Freezing
+REV_0326,PayEase UPI,2026-11-22,English,1,Unusable after the latest patch. Keeps crashing mid-payment! Please fix urgently.,4.7.1,18,App Crashes & Freezing
+REV_0327,PayEase UPI,2026-11-22,Hinglish,1,"Transaction fail hone ke baad refund aane mein 3 din lag gaye, bohot tension hoti hai.",4.7.1,0,Payment & Refund Delays
+REV_0328,PayEase UPI,2026-11-22,English,1,Unusable after the latest patch. Keeps crashing mid-payment! Please fix urgently.,4.5.2,1,App Crashes & Freezing
+REV_0329,PayEase UPI,2026-11-23,Hindi,2,कोई हेल्पलाइन नंबर नहीं है और ईमेल का कभी जवाब नहीं आता।,4.7.3,5,Customer Support Unresponsive
+REV_0330,PayEase UPI,2026-11-23,Hindi,5,साफ इंटरफ़ेस और समय पर बिल पेमेंट रिमाइंडर। रोज़मर्रा के पेमेंट के लिए सबसे अच्छा ऐप। बहुत बढ़िया।,4.7.3,2,Positive Experience & Rewards
+REV_0331,PayEase UPI,2026-11-23,Hinglish,1,"Transaction fail hone ke baad refund aane mein 3 din lag gaye, bohot tension hoti hai. Thanks team.",4.7.1,55,Payment & Refund Delays
+REV_0332,PayEase UPI,2026-11-23,Hindi,2,क्यूआर कोड स्कैन होने में बहुत समय लगता है और पिन डालने पर पेमेंट फेल हो जाता है।,4.5.2,1,Payment & Refund Delays
+REV_0333,PayEase UPI,2026-11-23,English,1,Cannot log back in after changing my SIM card. SMS verification fails every single time. Using on Android.,4.5.2,0,Login & OTP Failures
+REV_0334,PayEase UPI,2026-11-24,English,5,Super fast UPI transfers and zero failed payments for me so far. Love PayEase UPI!,4.7.1,2,Positive Experience & Rewards
+REV_0335,PayEase UPI,2026-11-24,Hinglish,3,Home screen pe itne saare loan ads aur popups bhar diye hain ki Scan & Pay button hi chup jata hai.,4.6.0,1,UI Clutter & Battery Drain
+REV_0336,PayEase UPI,2026-11-24,English,4,Works reliably at local shops and great cashback vouchers on mobile recharges.,4.7.1,1,Positive Experience & Rewards
+REV_0337,PayEase UPI,2026-11-24,English,1,App hangs badly on Android 14 whenever switching back from another app. Thanks.,4.7.3,1,App Crashes & Freezing
+REV_0338,PayEase UPI,2026-11-24,English,2,The new home screen redesign is super confusing. Takes 4 clicks just to see recent contacts. Using on Android.,4.7.1,1,UI Clutter & Battery Drain
+REV_0339,PayEase UPI,2026-11-24,Hinglish,1,"Ekdam bekaar update hai, payment ke beech mein app band ho jata hai. Jaldi fix karo bhai.",4.7.1,1,App Crashes & Freezing
+REV_0340,PayEase UPI,2026-11-24,Hindi,2,बाकी ऐप्स सही चल रहे हैं पर इसमें बार-बार बैंक सर्वर एरर दिखाता है। धन्यवाद।,4.6.0,2,Payment & Refund Delays
+REV_0341,PayEase UPI,2026-11-25,Hindi,2,नया होम स्क्रीन डिजाइन बहुत उलझा हुआ है। रीसेंट कॉन्टैक्ट्स देखने के लिए 4 बार क्लिक करना पड़ता है। उम्मीद है टीम इसे सुधारेगी।,4.7.3,0,UI Clutter & Battery Drain
+REV_0342,PayEase UPI,2026-11-25,Hinglish,1,"Support chat mein bas useless bot laga rakha hai, kisi real agent se baat hi nahi hoti. Jaldi fix karo bhai.",4.7.3,2,Customer Support Unresponsive
+REV_0343,PayEase UPI,2026-11-26,English,1,App hangs badly on Android 14 whenever switching back from another app.,4.6.0,0,App Crashes & Freezing
+REV_0344,PayEase UPI,2026-11-26,Hinglish,1,"Bhai bank se paise kat gaye par receiver ko nahi mile, 4 din se refund atka hua hai. Thanks team.",4.7.3,0,Payment & Refund Delays
+REV_0345,PayEase UPI,2026-11-26,English,2,Screen goes blank white whenever I try to check my bank balance. Thanks.,4.7.3,1,App Crashes & Freezing
+REV_0346,PayEase UPI,2026-11-27,English,1,Cannot log back in after changing my SIM card. SMS verification fails every single time. Thanks.,4.7.3,2,Login & OTP Failures
+REV_0347,PayEase UPI,2026-11-27,Hinglish,3,Background mein battery bohot zyada drain karta hai yeh app. Next update mein sudharo please.,4.7.1,0,UI Clutter & Battery Drain
+REV_0348,PayEase UPI,2026-11-27,English,1,App hangs badly on Android 14 whenever switching back from another app. Thanks.,4.5.2,0,App Crashes & Freezing
+REV_0349,PayEase UPI,2026-11-27,English,2,"Fingerprint unlock stopped working after update, forcing me to enter PIN repeatedly. Please fix urgently.",4.6.0,0,Login & OTP Failures
+REV_0350,PayEase UPI,2026-11-27,English,3,Too many loan ads and scratch card pop-ups blocking the Scan & Pay button. Please fix urgently.,4.5.2,5,UI Clutter & Battery Drain
+REV_0351,PayEase UPI,2026-11-27,Hinglish,2,Har do din mein apne aap logout ho jata hai aur phir se bank verify karna padta hai. Jaldi fix karo bhai.,4.6.0,2,Login & OTP Failures
+REV_0352,PayEase UPI,2026-11-27,Hindi,3,"ऐप बैकग्राउंड में बहुत ज़्यादा बैटरी खर्च करता है, भले ही इसे कम इस्तेमाल करें। उम्मीद है टीम इसे सुधारेगी।",4.6.0,1,UI Clutter & Battery Drain
+REV_0353,PayEase UPI,2026-11-27,Hinglish,4,Local shops pe turant scan hota hai aur recharge pe ache cashback offers mil jate hain.,4.7.3,0,Positive Experience & Rewards
+REV_0354,PayEase UPI,2026-11-27,Hindi,2,शाम के समय यूपीआई पेमेंट प्रोसेसिंग पर ही अटक जाता है। कृपया जल्दी ठीक करें।,4.7.3,2,Payment & Refund Delays
+REV_0355,PayEase UPI,2026-11-28,Hinglish,4,Local shops pe turant scan hota hai aur recharge pe ache cashback offers mil jate hain.,4.5.2,1,Positive Experience & Rewards
+REV_0356,PayEase UPI,2026-11-28,Hindi,1,"लेटेस्ट अपडेट के बाद ऐप बिल्कुल बेकार हो गया है, पेमेंट के बीच में क्रैश हो जाता है। बहुत निराशा हुई।",4.7.1,20,App Crashes & Freezing
+REV_0357,PayEase UPI,2026-11-28,English,2,Screen goes blank white whenever I try to check my bank balance. Disappointed.,4.6.0,1,App Crashes & Freezing
+REV_0358,PayEase UPI,2026-11-28,English,2,QR scanner takes forever to detect codes and then fails at the PIN screen.,4.6.0,0,Payment & Refund Delays
+REV_0359,PayEase UPI,2026-11-28,English,1,"Ever since the v4.8 update, PayEase UPI crashes immediately when I tap on transaction history. Disappointed.",4.6.0,68,App Crashes & Freezing
+REV_0360,PayEase UPI,2026-11-28,English,1,App hangs badly on Android 14 whenever switching back from another app. Thanks.,4.5.2,20,App Crashes & Freezing
+REV_0361,PayEase UPI,2026-11-29,Hindi,1,नए अपडेट के बाद ट्रांजैक्शन हिस्ट्री खोलते ही PayEase UPI तुरंत क्रैश हो जाता है। उम्मीद है टीम इसे सुधारेगी।,4.7.3,5,App Crashes & Freezing
+REV_0362,PayEase UPI,2026-11-29,English,1,"Ever since the v4.8 update, PayEase UPI crashes immediately when I tap on transaction history. Thanks.",4.6.0,0,App Crashes & Freezing
+REV_0363,PayEase UPI,2026-11-30,English,2,QR scanner takes forever to detect codes and then fails at the PIN screen. Disappointed.,4.7.3,2,Payment & Refund Delays
+REV_0364,PayEase UPI,2026-11-30,English,1,Money got debited from my bank account on PayEase UPI but the merchant never received it. Been 4 days with no refund! Hope team sees this.,4.7.1,18,Payment & Refund Delays
+REV_0365,PayEase UPI,2026-11-30,Hinglish,2,"Splash screen pe hi app freeze ho jata hai, force stop karke dubara kholna padta hai. Jaldi fix karo bhai.",4.7.3,1,App Crashes & Freezing
+REV_0366,PayEase UPI,2026-11-30,English,3,App drains 18% battery in the background even when I barely open it. Please fix urgently.,4.7.3,2,UI Clutter & Battery Drain
+REV_0367,PayEase UPI,2026-11-30,Hinglish,1,"Transaction fail hone ke baad refund aane mein 3 din lag gaye, bohot tension hoti hai. Thanks team.",4.5.2,20,Payment & Refund Delays
+REV_0368,PayEase UPI,2026-11-30,English,1,"Ever since the v4.8 update, PayEase UPI crashes immediately when I tap on transaction history. Thanks.",4.7.3,47,App Crashes & Freezing
+REV_0369,PayEase UPI,2026-11-30,Hinglish,5,"Ekdum fast UPI transfer hota hai, abhi tak ek bhi payment fail nahi hua. Mast app hai! Keep it up!",4.7.1,1,Positive Experience & Rewards
+REV_0370,PayEase UPI,2026-12-01,Hindi,5,बहुत ही तेज़ यूपीआई ट्रांसफर और अब तक कोई पेमेंट फेल नहीं हुआ। शानदार ऐप!,4.5.2,1,Positive Experience & Rewards
+REV_0371,PayEase UPI,2026-12-01,Hindi,1,PayEase UPI से बैंक खाते से पैसे कट गए लेकिन सामने वाले को नहीं मिले। 4 दिन हो गए रिफंड नहीं आया! कृपया जल्दी ठीक करें।,4.7.1,0,Payment & Refund Delays
+REV_0372,PayEase UPI,2026-12-01,Hinglish,1,OTP 10 minute late aata hai jab tak timer khatam ho chuka hota hai.,4.7.3,0,Login & OTP Failures
+REV_0373,PayEase UPI,2026-12-02,English,1,Unusable after the latest patch. Keeps crashing mid-payment! Please fix urgently.,4.7.1,0,App Crashes & Freezing
+REV_0374,PayEase UPI,2026-12-02,English,2,Raised a complaint ticket 5 days ago for a stuck refund and it was closed without resolution. Using on Android.,4.5.2,0,Customer Support Unresponsive
+REV_0375,PayEase UPI,2026-12-02,Hinglish,1,Electricity bill ke liye double payment deduct ho gaya auto-pay se. Jaldi fix karo bhai.,4.7.1,0,Payment & Refund Delays
+REV_0376,PayEase UPI,2026-12-02,Hinglish,2,Update ke baad fingerprint lock kaam nahi kar raha PayEase UPI mein. Bohot irritating hai.,4.5.2,1,Login & OTP Failures
+REV_0377,PayEase UPI,2026-12-02,Hinglish,1,"Bhai bank se paise kat gaye par receiver ko nahi mile, 4 din se refund atka hua hai. Jaldi fix karo bhai.",4.5.2,0,Payment & Refund Delays
+REV_0378,PayEase UPI,2026-12-02,Hinglish,2,Bank balance check karne jao toh screen blank white ho jati hai.,4.6.0,2,App Crashes & Freezing
+REV_0379,PayEase UPI,2026-12-02,English,5,Clean interface and instant bill payment reminders. My go-to daily payment app. Great work!,4.7.3,0,Positive Experience & Rewards
+REV_0380,PayEase UPI,2026-12-02,Hinglish,2,"Splash screen pe hi app freeze ho jata hai, force stop karke dubara kholna padta hai. Next update mein sudharo please.",4.6.0,12,App Crashes & Freezing
+REV_0381,PayEase UPI,2026-12-02,English,5,Super fast UPI transfers and zero failed payments for me so far. Love PayEase UPI! Great work!,4.7.1,0,Positive Experience & Rewards
+REV_0382,PayEase UPI,2026-12-03,Hinglish,1,"Support chat mein bas useless bot laga rakha hai, kisi real agent se baat hi nahi hoti. Bohot irritating hai.",4.6.0,29,Customer Support Unresponsive
+REV_0383,PayEase UPI,2026-12-03,English,2,No phone helpline number available and email support never replies. Thanks.,4.7.1,5,Customer Support Unresponsive
+REV_0384,PayEase UPI,2026-12-03,English,1,Failed transaction took 72 hours to refund. Very stressful when paying bills. Disappointed.,4.7.1,0,Payment & Refund Delays
+REV_0385,PayEase UPI,2026-12-03,English,2,UPI payment gets stuck on processing screen every evening during peak hours.,4.6.0,45,Payment & Refund Delays
+REV_0386,PayEase UPI,2026-12-03,English,2,Bank server error keeps popping up even when other UPI apps work fine. Using on Android.,4.7.1,1,Payment & Refund Delays
+REV_0387,PayEase UPI,2026-12-03,English,1,Money got debited from my bank account on PayEase UPI but the merchant never received it. Been 4 days with no refund! Thanks.,4.7.1,23,Payment & Refund Delays
+REV_0388,PayEase UPI,2026-12-03,Hindi,2,बाकी ऐप्स सही चल रहे हैं पर इसमें बार-बार बैंक सर्वर एरर दिखाता है।,4.7.3,0,Payment & Refund Delays
+REV_0389,PayEase UPI,2026-12-03,Hinglish,1,"Transaction fail hone ke baad refund aane mein 3 din lag gaye, bohot tension hoti hai. Thanks team.",4.5.2,12,Payment & Refund Delays
+REV_0390,PayEase UPI,2026-12-04,Hindi,2,क्यूआर कोड स्कैन होने में बहुत समय लगता है और पिन डालने पर पेमेंट फेल हो जाता है। उम्मीद है टीम इसे सुधारेगी।,4.7.1,0,Payment & Refund Delays
+REV_0391,PayEase UPI,2026-12-04,English,2,The new home screen redesign is super confusing. Takes 4 clicks just to see recent contacts. Please fix urgently.,4.5.2,0,UI Clutter & Battery Drain
+REV_0392,PayEase UPI,2026-12-04,Hindi,2,क्यूआर कोड स्कैन होने में बहुत समय लगता है और पिन डालने पर पेमेंट फेल हो जाता है। उम्मीद है टीम इसे सुधारेगी।,4.7.3,0,Payment & Refund Delays
+REV_0393,PayEase UPI,2026-12-04,English,1,Cannot log back in after changing my SIM card. SMS verification fails every single time. Hope team sees this.,4.5.2,1,Login & OTP Failures
+REV_0394,PayEase UPI,2026-12-04,Hindi,2,फंसे हुए रिफंड के लिए 5 दिन पहले शिकायत की थी और बिना समाधान के टिकट बंद कर दिया गया।,4.7.3,2,Customer Support Unresponsive
+REV_0395,PayEase UPI,2026-12-04,Hinglish,3,Home screen pe itne saare loan ads aur popups bhar diye hain ki Scan & Pay button hi chup jata hai. Bohot irritating hai.,4.5.2,0,UI Clutter & Battery Drain
+REV_0396,PayEase UPI,2026-12-05,English,1,"Ever since the v4.8 update, PayEase UPI crashes immediately when I tap on transaction history. Disappointed.",4.7.3,12,App Crashes & Freezing
+REV_0397,PayEase UPI,2026-12-05,Hinglish,2,QR scan karne mein itna time lagta hai aur end mein payment failed dikha deta hai. Next update mein sudharo please.,4.7.3,0,Payment & Refund Delays
+REV_0398,PayEase UPI,2026-12-05,Hindi,2,बैंक बैलेंस चेक करने पर स्क्रीन पूरी सफेद हो जाती है। बहुत निराशा हुई।,4.6.0,2,App Crashes & Freezing
+REV_0399,PayEase UPI,2026-12-05,English,2,The new home screen redesign is super confusing. Takes 4 clicks just to see recent contacts. Thanks.,4.7.3,12,UI Clutter & Battery Drain
+REV_0400,PayEase UPI,2026-12-05,English,1,Unusable after the latest patch. Keeps crashing mid-payment! Using on Android.,4.7.1,30,App Crashes & Freezing
+REV_0401,PayEase UPI,2026-12-05,Hinglish,1,OTP 10 minute late aata hai jab tak timer khatam ho chuka hota hai. Bohot irritating hai.,4.7.3,28,Login & OTP Failures
+REV_0402,PayEase UPI,2026-12-05,English,1,Failed transaction took 72 hours to refund. Very stressful when paying bills. Using on Android.,4.7.1,26,Payment & Refund Delays
+REV_0403,PayEase UPI,2026-12-05,English,2,"Fingerprint unlock stopped working after update, forcing me to enter PIN repeatedly. Hope team sees this.",4.7.3,1,Login & OTP Failures
+REV_0404,PayEase UPI,2026-12-05,English,3,Too many loan ads and scratch card pop-ups blocking the Scan & Pay button. Please fix urgently.,4.5.2,5,UI Clutter & Battery Drain
+REV_0405,PayEase UPI,2026-12-06,English,1,"Ever since the v4.8 update, PayEase UPI crashes immediately when I tap on transaction history. Please fix urgently.",4.7.3,0,App Crashes & Freezing
+REV_0406,PayEase UPI,2026-12-07,Hinglish,1,OTP 10 minute late aata hai jab tak timer khatam ho chuka hota hai. Next update mein sudharo please.,4.7.1,5,Login & OTP Failures
+REV_0407,PayEase UPI,2026-12-07,Hindi,2,शाम के समय यूपीआई पेमेंट प्रोसेसिंग पर ही अटक जाता है। धन्यवाद।,4.7.1,5,Payment & Refund Delays
+REV_0408,PayEase UPI,2026-12-07,Hinglish,1,OTP 10 minute late aata hai jab tak timer khatam ho chuka hota hai. Jaldi fix karo bhai.,4.5.2,26,Login & OTP Failures
+REV_0409,PayEase UPI,2026-12-07,English,2,"Fingerprint unlock stopped working after update, forcing me to enter PIN repeatedly.",4.7.3,28,Login & OTP Failures
+REV_0410,PayEase UPI,2026-12-07,Hinglish,2,Update ke baad fingerprint lock kaam nahi kar raha PayEase UPI mein.,4.7.1,2,Login & OTP Failures
+REV_0411,PayEase UPI,2026-12-07,English,2,App keeps logging me out randomly every two days and asks for device binding again. Disappointed.,4.6.0,1,Login & OTP Failures
+REV_0412,PayEase UPI,2026-12-07,Hindi,2,"अपडेट के बाद फिंगरप्रिंट लॉक काम नहीं कर रहा है, बार-बार पिन डालना पड़ता है। उम्मीद है टीम इसे सुधारेगी।",4.7.3,0,Login & OTP Failures
+REV_0413,PayEase UPI,2026-12-08,English,1,Unusable after the latest patch. Keeps crashing mid-payment! Please fix urgently.,4.7.3,5,App Crashes & Freezing
+REV_0414,PayEase UPI,2026-12-08,English,2,"Fingerprint unlock stopped working after update, forcing me to enter PIN repeatedly. Thanks.",4.6.0,0,Login & OTP Failures
+REV_0415,PayEase UPI,2026-12-08,Hindi,2,बैंक बैलेंस चेक करने पर स्क्रीन पूरी सफेद हो जाती है। कृपया जल्दी ठीक करें।,4.6.0,0,App Crashes & Freezing
+REV_0416,PayEase UPI,2026-12-08,English,4,Works reliably at local shops and great cashback vouchers on mobile recharges. Keep it up.,4.5.2,0,Positive Experience & Rewards
+REV_0417,PayEase UPI,2026-12-08,Hindi,2,शाम के समय यूपीआई पेमेंट प्रोसेसिंग पर ही अटक जाता है। धन्यवाद।,4.6.0,2,Payment & Refund Delays
+REV_0418,PayEase UPI,2026-12-08,English,3,App drains 18% battery in the background even when I barely open it. Disappointed.,4.7.1,12,UI Clutter & Battery Drain
+REV_0419,PayEase UPI,2026-12-08,English,1,Failed transaction took 72 hours to refund. Very stressful when paying bills. Hope team sees this.,4.7.3,0,Payment & Refund Delays
+REV_0420,PayEase UPI,2026-12-09,English,1,Money got debited from my bank account on PayEase UPI but the merchant never received it. Been 4 days with no refund! Hope team sees this.,4.5.2,2,Payment & Refund Delays
+REV_0421,PayEase UPI,2026-12-09,Hinglish,1,"Ekdam bekaar update hai, payment ke beech mein app band ho jata hai.",4.7.3,1,App Crashes & Freezing
+REV_0422,PayEase UPI,2026-12-10,Hinglish,2,Update ke baad fingerprint lock kaam nahi kar raha PayEase UPI mein. Thanks team.,4.7.3,1,Login & OTP Failures
+REV_0423,PayEase UPI,2026-12-10,English,3,Too many loan ads and scratch card pop-ups blocking the Scan & Pay button. Disappointed.,4.7.1,1,UI Clutter & Battery Drain
+REV_0424,PayEase UPI,2026-12-10,English,1,App hangs badly on Android 14 whenever switching back from another app. Hope team sees this.,4.5.2,5,App Crashes & Freezing
+REV_0425,PayEase UPI,2026-12-10,Hindi,2,नया होम स्क्रीन डिजाइन बहुत उलझा हुआ है। रीसेंट कॉन्टैक्ट्स देखने के लिए 4 बार क्लिक करना पड़ता है।,4.7.3,0,UI Clutter & Battery Drain
+REV_0426,PayEase UPI,2026-12-10,Hinglish,2,QR scan karne mein itna time lagta hai aur end mein payment failed dikha deta hai. Bohot irritating hai.,4.7.3,0,Payment & Refund Delays
+REV_0427,PayEase UPI,2026-12-10,Hinglish,2,"5 din pehle ticket raise kiya tha stuck payment ke liye, bina solve kiye close kar diya. Next update mein sudharo please.",4.6.0,12,Customer Support Unresponsive
+REV_0428,PayEase UPI,2026-12-10,English,2,App freezes completely on the splash screen. Have to force close it twice just to pay. Thanks.,4.6.0,0,App Crashes & Freezing
+REV_0429,PayEase UPI,2026-12-10,Hinglish,5,"Ekdum fast UPI transfer hota hai, abhi tak ek bhi payment fail nahi hua. Mast app hai! Mast kaam!",4.5.2,2,Positive Experience & Rewards
+REV_0430,PayEase UPI,2026-12-10,English,2,App freezes completely on the splash screen. Have to force close it twice just to pay.,4.6.0,0,App Crashes & Freezing
+REV_0431,PayEase UPI,2026-12-11,Hindi,2,बैंक बैलेंस चेक करने पर स्क्रीन पूरी सफेद हो जाती है। उम्मीद है टीम इसे सुधारेगी।,4.8.0,1,App Crashes & Freezing
+REV_0432,PayEase UPI,2026-12-11,English,3,App drains 18% battery in the background even when I barely open it. Hope team sees this.,4.8.1,1,UI Clutter & Battery Drain
+REV_0433,PayEase UPI,2026-12-11,Hinglish,1,"Ekdam bekaar update hai, payment ke beech mein app band ho jata hai.",4.8.0,27,App Crashes & Freezing
+REV_0434,PayEase UPI,2026-12-11,English,1,Failed transaction took 72 hours to refund. Very stressful when paying bills. Disappointed.,4.8.1,28,Payment & Refund Delays
+REV_0435,PayEase UPI,2026-12-11,Hinglish,2,QR scan karne mein itna time lagta hai aur end mein payment failed dikha deta hai.,4.8.1,0,Payment & Refund Delays
+REV_0436,PayEase UPI,2026-12-11,Hinglish,2,Shaam ke time PayEase UPI pe UPI payment processing pe hi ghumta rehta hai. Thanks team.,4.8.0,0,Payment & Refund Delays
+REV_0437,PayEase UPI,2026-12-11,Hinglish,1,"Ekdam bekaar update hai, payment ke beech mein app band ho jata hai.",4.8.1,45,App Crashes & Freezing
+REV_0438,PayEase UPI,2026-12-11,Hindi,1,"लेटेस्ट अपडेट के बाद ऐप बिल्कुल बेकार हो गया है, पेमेंट के बीच में क्रैश हो जाता है।",4.8.0,2,App Crashes & Freezing
+REV_0439,PayEase UPI,2026-12-12,Hinglish,2,QR scan karne mein itna time lagta hai aur end mein payment failed dikha deta hai. Jaldi fix karo bhai.,4.8.1,28,Payment & Refund Delays
+REV_0440,PayEase UPI,2026-12-12,English,4,Works reliably at local shops and great cashback vouchers on mobile recharges. Keep it up.,4.8.1,0,Positive Experience & Rewards
+REV_0441,PayEase UPI,2026-12-12,Hinglish,2,"Customer care ka koi response nahi aata, email aur chat dono bekaar hain.",4.8.1,0,Customer Support Unresponsive
+REV_0442,PayEase UPI,2026-12-12,Hinglish,1,Latest update ke baad transaction history kholte hi PayEase UPI crash ho jata hai. Jaldi fix karo bhai.,4.8.1,22,App Crashes & Freezing
+REV_0443,PayEase UPI,2026-12-12,Hinglish,1,Latest update ke baad transaction history kholte hi PayEase UPI crash ho jata hai. Bohot irritating hai.,4.8.1,27,App Crashes & Freezing
+REV_0444,PayEase UPI,2026-12-12,Hinglish,2,QR scan karne mein itna time lagta hai aur end mein payment failed dikha deta hai. Thanks team.,4.8.1,28,Payment & Refund Delays
+REV_0445,PayEase UPI,2026-12-12,Hindi,2,शुरुआती स्क्रीन पर ही ऐप फ्रीज हो जाता है। पेमेंट करने के लिए दो बार बंद करके चालू करना पड़ता है। बहुत निराशा हुई।,4.8.1,0,App Crashes & Freezing
+REV_0446,PayEase UPI,2026-12-12,Hinglish,2,Dusre apps mein UPI mast chal raha hai par PayEase UPI mein hamesha bank server down batata hai. Bohot irritating hai.,4.8.0,0,Payment & Refund Delays
+REV_0447,PayEase UPI,2026-12-12,English,1,Failed transaction took 72 hours to refund. Very stressful when paying bills. Thanks.,4.8.0,0,Payment & Refund Delays
+REV_0448,PayEase UPI,2026-12-12,Hindi,1,"लेटेस्ट अपडेट के बाद ऐप बिल्कुल बेकार हो गया है, पेमेंट के बीच में क्रैश हो जाता है।",4.8.0,5,App Crashes & Freezing
+REV_0449,PayEase UPI,2026-12-12,Hindi,2,कोई हेल्पलाइन नंबर नहीं है और ईमेल का कभी जवाब नहीं आता। उम्मीद है टीम इसे सुधारेगी।,4.8.0,1,Customer Support Unresponsive
+REV_0450,PayEase UPI,2026-12-12,Hinglish,2,"5 din pehle ticket raise kiya tha stuck payment ke liye, bina solve kiye close kar diya. Bohot irritating hai.",4.8.0,5,Customer Support Unresponsive
+REV_0451,PayEase UPI,2026-12-13,Hinglish,2,Dusre apps mein UPI mast chal raha hai par PayEase UPI mein hamesha bank server down batata hai. Jaldi fix karo bhai.,4.8.1,45,Payment & Refund Delays
+REV_0452,PayEase UPI,2026-12-13,English,1,"Ever since the v4.8 update, PayEase UPI crashes immediately when I tap on transaction history. Hope team sees this.",4.8.1,0,App Crashes & Freezing
+REV_0453,PayEase UPI,2026-12-13,Hindi,3,स्कैन और पे बटन के ऊपर बहुत ज़्यादा लोन के विज्ञापन और पॉप-अप आते हैं।,4.8.0,0,UI Clutter & Battery Drain
+REV_0454,PayEase UPI,2026-12-13,Hinglish,1,Electricity bill ke liye double payment deduct ho gaya auto-pay se. Bohot irritating hai.,4.8.0,12,Payment & Refund Delays
+REV_0455,PayEase UPI,2026-12-13,Hinglish,2,"Naya UI design bohot confusing hai bhai, pehle wala simple aur fast tha. Next update mein sudharo please.",4.8.0,1,UI Clutter & Battery Drain
+REV_0456,PayEase UPI,2026-12-13,Hinglish,1,"Transaction fail hone ke baad refund aane mein 3 din lag gaye, bohot tension hoti hai. Next update mein sudharo please.",4.8.0,0,Payment & Refund Delays
+REV_0457,PayEase UPI,2026-12-13,English,5,Super fast UPI transfers and zero failed payments for me so far. Love PayEase UPI! Keep it up.,4.8.0,5,Positive Experience & Rewards
+REV_0458,PayEase UPI,2026-12-13,Hindi,1,फेल ट्रांजैक्शन का रिफंड आने में 72 घंटे लग गए। बिल भरते समय बहुत परेशानी होती है। धन्यवाद।,4.8.1,5,Payment & Refund Delays
+REV_0459,PayEase UPI,2026-12-13,Hindi,1,"लेटेस्ट अपडेट के बाद ऐप बिल्कुल बेकार हो गया है, पेमेंट के बीच में क्रैश हो जाता है। कृपया जल्दी ठीक करें।",4.8.1,0,App Crashes & Freezing
+REV_0460,PayEase UPI,2026-12-14,English,2,Screen goes blank white whenever I try to check my bank balance. Please fix urgently.,4.8.1,0,App Crashes & Freezing
+REV_0461,PayEase UPI,2026-12-14,Hinglish,2,QR scan karne mein itna time lagta hai aur end mein payment failed dikha deta hai. Next update mein sudharo please.,4.8.1,0,Payment & Refund Delays
+REV_0462,PayEase UPI,2026-12-14,Hinglish,2,Shaam ke time PayEase UPI pe UPI payment processing pe hi ghumta rehta hai. Bohot irritating hai.,4.8.0,1,Payment & Refund Delays
+REV_0463,PayEase UPI,2026-12-14,Hinglish,1,"SIM change karne ke baad login hi nahi ho raha, SMS verification baar-baar fail ho raha hai. Next update mein sudharo please.",4.8.1,0,Login & OTP Failures
+REV_0464,PayEase UPI,2026-12-14,Hinglish,1,"Transaction fail hone ke baad refund aane mein 3 din lag gaye, bohot tension hoti hai. Thanks team.",4.8.0,10,Payment & Refund Delays
+REV_0465,PayEase UPI,2026-12-14,Hinglish,1,Latest update ke baad transaction history kholte hi PayEase UPI crash ho jata hai. Next update mein sudharo please.,4.8.0,11,App Crashes & Freezing
+REV_0466,PayEase UPI,2026-12-14,Hindi,2,शुरुआती स्क्रीन पर ही ऐप फ्रीज हो जाता है। पेमेंट करने के लिए दो बार बंद करके चालू करना पड़ता है। बहुत निराशा हुई।,4.8.0,2,App Crashes & Freezing
+REV_0467,PayEase UPI,2026-12-14,Hinglish,1,"Transaction fail hone ke baad refund aane mein 3 din lag gaye, bohot tension hoti hai. Next update mein sudharo please.",4.8.1,2,Payment & Refund Delays
+REV_0468,PayEase UPI,2026-12-14,Hindi,2,फंसे हुए रिफंड के लिए 5 दिन पहले शिकायत की थी और बिना समाधान के टिकट बंद कर दिया गया। धन्यवाद।,4.8.1,1,Customer Support Unresponsive
+REV_0469,PayEase UPI,2026-12-14,Hinglish,2,"Splash screen pe hi app freeze ho jata hai, force stop karke dubara kholna padta hai. Jaldi fix karo bhai.",4.8.1,2,App Crashes & Freezing
+REV_0470,PayEase UPI,2026-12-14,Hindi,2,हर दो दिन में ऐप अपने आप लॉगआउट हो जाता है और फिर से वेरिफिकेशन मांगता है। कृपया जल्दी ठीक करें।,4.8.1,0,Login & OTP Failures
+REV_0471,PayEase UPI,2026-12-14,English,1,App hangs badly on Android 14 whenever switching back from another app.,4.8.1,2,App Crashes & Freezing
+REV_0472,PayEase UPI,2026-12-14,Hinglish,1,Phone mein PayEase UPI bohot hang kar raha hai pichle ek hafte se. Jaldi fix karo bhai.,4.8.0,0,App Crashes & Freezing
+REV_0473,PayEase UPI,2026-12-15,English,1,Unusable after the latest patch. Keeps crashing mid-payment!,4.8.1,0,App Crashes & Freezing
+REV_0474,PayEase UPI,2026-12-15,Hinglish,2,Dusre apps mein UPI mast chal raha hai par PayEase UPI mein hamesha bank server down batata hai. Jaldi fix karo bhai.,4.8.0,1,Payment & Refund Delays
+REV_0475,PayEase UPI,2026-12-15,English,1,Failed transaction took 72 hours to refund. Very stressful when paying bills. Using on Android.,4.8.0,5,Payment & Refund Delays
+REV_0476,PayEase UPI,2026-12-15,English,1,AutoPay deducted twice this month for my electricity bill. Terrible payment handling.,4.8.0,29,Payment & Refund Delays
+REV_0477,PayEase UPI,2026-12-15,Hinglish,2,"Customer care ka koi response nahi aata, email aur chat dono bekaar hain. Jaldi fix karo bhai.",4.8.1,45,Customer Support Unresponsive
+REV_0478,PayEase UPI,2026-12-15,Hindi,1,"लेटेस्ट अपडेट के बाद ऐप बिल्कुल बेकार हो गया है, पेमेंट के बीच में क्रैश हो जाता है। बहुत निराशा हुई।",4.8.0,2,App Crashes & Freezing
+REV_0479,PayEase UPI,2026-12-15,English,5,Clean interface and instant bill payment reminders. My go-to daily payment app.,4.8.0,12,Positive Experience & Rewards
+REV_0480,PayEase UPI,2026-12-15,Hindi,1,नए अपडेट के बाद ट्रांजैक्शन हिस्ट्री खोलते ही PayEase UPI तुरंत क्रैश हो जाता है। धन्यवाद।,4.8.1,0,App Crashes & Freezing
+REV_0481,PayEase UPI,2026-12-15,English,1,App hangs badly on Android 14 whenever switching back from another app. Please fix urgently.,4.8.1,2,App Crashes & Freezing
+REV_0482,PayEase UPI,2026-12-15,Hindi,1,PayEase UPI से बैंक खाते से पैसे कट गए लेकिन सामने वाले को नहीं मिले। 4 दिन हो गए रिफंड नहीं आया! धन्यवाद।,4.8.0,1,Payment & Refund Delays
+REV_0483,PayEase UPI,2026-12-15,Hindi,2,"अपडेट के बाद फिंगरप्रिंट लॉक काम नहीं कर रहा है, बार-बार पिन डालना पड़ता है। उम्मीद है टीम इसे सुधारेगी।",4.8.1,0,Login & OTP Failures
+REV_0484,PayEase UPI,2026-12-15,Hinglish,2,Update ke baad fingerprint lock kaam nahi kar raha PayEase UPI mein. Next update mein sudharo please.,4.8.1,2,Login & OTP Failures
+REV_0485,PayEase UPI,2026-12-15,Hindi,1,फेल ट्रांजैक्शन का रिफंड आने में 72 घंटे लग गए। बिल भरते समय बहुत परेशानी होती है। बहुत निराशा हुई।,4.8.1,10,Payment & Refund Delays
+REV_0486,PayEase UPI,2026-12-16,Hindi,1,फेल ट्रांजैक्शन का रिफंड आने में 72 घंटे लग गए। बिल भरते समय बहुत परेशानी होती है। उम्मीद है टीम इसे सुधारेगी।,4.8.1,27,Payment & Refund Delays
+REV_0487,PayEase UPI,2026-12-16,English,2,UPI payment gets stuck on processing screen every evening during peak hours. Thanks.,4.8.1,0,Payment & Refund Delays
+REV_0488,PayEase UPI,2026-12-16,English,1,AutoPay deducted twice this month for my electricity bill. Terrible payment handling.,4.8.0,1,Payment & Refund Delays
+REV_0489,PayEase UPI,2026-12-16,Hinglish,1,"SIM change karne ke baad login hi nahi ho raha, SMS verification baar-baar fail ho raha hai. Bohot irritating hai.",4.8.1,12,Login & OTP Failures
+REV_0490,PayEase UPI,2026-12-16,English,2,Screen goes blank white whenever I try to check my bank balance. Hope team sees this.,4.8.1,0,App Crashes & Freezing
+REV_0491,PayEase UPI,2026-12-16,English,2,Screen goes blank white whenever I try to check my bank balance. Disappointed.,4.8.0,12,App Crashes & Freezing
+REV_0492,PayEase UPI,2026-12-16,Hinglish,1,"Transaction fail hone ke baad refund aane mein 3 din lag gaye, bohot tension hoti hai.",4.8.1,0,Payment & Refund Delays
+REV_0493,PayEase UPI,2026-12-16,Hinglish,1,Electricity bill ke liye double payment deduct ho gaya auto-pay se. Jaldi fix karo bhai.,4.8.1,1,Payment & Refund Delays
+REV_0494,PayEase UPI,2026-12-16,Hinglish,2,Bank balance check karne jao toh screen blank white ho jati hai. Thanks team.,4.8.0,1,App Crashes & Freezing
+REV_0495,PayEase UPI,2026-12-16,Hindi,2,हर दो दिन में ऐप अपने आप लॉगआउट हो जाता है और फिर से वेरिफिकेशन मांगता है।,4.8.1,0,Login & OTP Failures
+REV_0496,PayEase UPI,2026-12-16,Hinglish,1,"Bhai bank se paise kat gaye par receiver ko nahi mile, 4 din se refund atka hua hai.",4.8.0,0,Payment & Refund Delays
+REV_0497,PayEase UPI,2026-12-16,English,5,Super fast UPI transfers and zero failed payments for me so far. Love PayEase UPI!,4.8.0,0,Positive Experience & Rewards
+REV_0498,PayEase UPI,2026-12-16,English,2,App freezes completely on the splash screen. Have to force close it twice just to pay. Hope team sees this.,4.8.1,5,App Crashes & Freezing
+REV_0499,PayEase UPI,2026-12-16,Hindi,2,शुरुआती स्क्रीन पर ही ऐप फ्रीज हो जाता है। पेमेंट करने के लिए दो बार बंद करके चालू करना पड़ता है। धन्यवाद।,4.8.1,0,App Crashes & Freezing
+REV_0500,PayEase UPI,2026-12-17,Hindi,1,दूसरे ऐप से वापस आने पर PayEase UPI बहुत ज़्यादा हैंग होता है। उम्मीद है टीम इसे सुधारेगी।,4.8.0,19,App Crashes & Freezing
+REV_0501,PayEase UPI,2026-12-17,Hindi,2,नया होम स्क्रीन डिजाइन बहुत उलझा हुआ है। रीसेंट कॉन्टैक्ट्स देखने के लिए 4 बार क्लिक करना पड़ता है। कृपया जल्दी ठीक करें।,4.8.1,1,UI Clutter & Battery Drain
+REV_0502,PayEase UPI,2026-12-17,English,2,No phone helpline number available and email support never replies. Please fix urgently.,4.8.1,2,Customer Support Unresponsive
+REV_0503,PayEase UPI,2026-12-17,Hindi,2,"अपडेट के बाद फिंगरप्रिंट लॉक काम नहीं कर रहा है, बार-बार पिन डालना पड़ता है।",4.8.1,1,Login & OTP Failures
+REV_0504,PayEase UPI,2026-12-17,Hinglish,1,"Ekdam bekaar update hai, payment ke beech mein app band ho jata hai. Bohot irritating hai.",4.8.0,28,App Crashes & Freezing
+REV_0505,PayEase UPI,2026-12-17,English,1,Unusable after the latest patch. Keeps crashing mid-payment! Using on Android.,4.8.1,0,App Crashes & Freezing
+REV_0506,PayEase UPI,2026-12-17,Hindi,2,हर दो दिन में ऐप अपने आप लॉगआउट हो जाता है और फिर से वेरिफिकेशन मांगता है। धन्यवाद।,4.8.1,0,Login & OTP Failures
+REV_0507,PayEase UPI,2026-12-17,Hindi,5,साफ इंटरफ़ेस और समय पर बिल पेमेंट रिमाइंडर। रोज़मर्रा के पेमेंट के लिए सबसे अच्छा ऐप। धन्यवाद।,4.8.1,45,Positive Experience & Rewards
+REV_0508,PayEase UPI,2026-12-17,Hinglish,5,"Daily use ke liye best app hai, bill reminders aur split expense feature kaafi helpful hai.",4.8.1,1,Positive Experience & Rewards
+REV_0509,PayEase UPI,2026-12-18,Hindi,2,हर दो दिन में ऐप अपने आप लॉगआउट हो जाता है और फिर से वेरिफिकेशन मांगता है।,4.8.1,28,Login & OTP Failures
+REV_0510,PayEase UPI,2026-12-18,Hinglish,2,QR scan karne mein itna time lagta hai aur end mein payment failed dikha deta hai. Bohot irritating hai.,4.8.0,0,Payment & Refund Delays
+REV_0511,PayEase UPI,2026-12-18,Hindi,1,PayEase UPI से बैंक खाते से पैसे कट गए लेकिन सामने वाले को नहीं मिले। 4 दिन हो गए रिफंड नहीं आया! कृपया जल्दी ठीक करें।,4.8.0,1,Payment & Refund Delays
+REV_0512,PayEase UPI,2026-12-18,English,2,Screen goes blank white whenever I try to check my bank balance. Please fix urgently.,4.8.1,0,App Crashes & Freezing
+REV_0513,PayEase UPI,2026-12-18,English,2,QR scanner takes forever to detect codes and then fails at the PIN screen.,4.8.1,1,Payment & Refund Delays
+REV_0514,PayEase UPI,2026-12-18,Hinglish,1,Electricity bill ke liye double payment deduct ho gaya auto-pay se. Jaldi fix karo bhai.,4.8.1,0,Payment & Refund Delays
+REV_0515,PayEase UPI,2026-12-18,Hinglish,2,Har do din mein apne aap logout ho jata hai aur phir se bank verify karna padta hai.,4.8.1,2,Login & OTP Failures
+REV_0516,PayEase UPI,2026-12-19,English,1,Money got debited from my bank account on PayEase UPI but the merchant never received it. Been 4 days with no refund!,4.8.0,0,Payment & Refund Delays
+REV_0517,PayEase UPI,2026-12-19,Hinglish,1,"Ekdam bekaar update hai, payment ke beech mein app band ho jata hai. Bohot irritating hai.",4.8.1,0,App Crashes & Freezing
+REV_0518,PayEase UPI,2026-12-19,Hinglish,2,Bank balance check karne jao toh screen blank white ho jati hai.,4.8.1,5,App Crashes & Freezing
+REV_0519,PayEase UPI,2026-12-19,Hindi,4,स्थानीय दुकानों पर बढ़िया काम करता है और मोबाइल रिचार्ज पर अच्छे कैशबैक वाउचर मिलते हैं।,4.8.1,2,Positive Experience & Rewards
+REV_0520,PayEase UPI,2026-12-19,Hindi,2,शुरुआती स्क्रीन पर ही ऐप फ्रीज हो जाता है। पेमेंट करने के लिए दो बार बंद करके चालू करना पड़ता है। उम्मीद है टीम इसे सुधारेगी।,4.8.0,12,App Crashes & Freezing
+REV_0521,PayEase UPI,2026-12-19,English,2,UPI payment gets stuck on processing screen every evening during peak hours. Thanks.,4.8.0,1,Payment & Refund Delays
+REV_0522,PayEase UPI,2026-12-19,English,2,No phone helpline number available and email support never replies.,4.8.0,5,Customer Support Unresponsive
+REV_0523,PayEase UPI,2026-12-19,Hinglish,1,Latest update ke baad transaction history kholte hi PayEase UPI crash ho jata hai. Next update mein sudharo please.,4.8.1,2,App Crashes & Freezing
+REV_0524,PayEase UPI,2026-12-19,English,1,Money got debited from my bank account on PayEase UPI but the merchant never received it. Been 4 days with no refund! Thanks.,4.8.0,1,Payment & Refund Delays
+REV_0525,PayEase UPI,2026-12-19,Hinglish,1,"Bhai bank se paise kat gaye par receiver ko nahi mile, 4 din se refund atka hua hai. Jaldi fix karo bhai.",4.8.0,30,Payment & Refund Delays
+REV_0526,PayEase UPI,2026-12-20,Hinglish,1,"Bhai bank se paise kat gaye par receiver ko nahi mile, 4 din se refund atka hua hai. Bohot irritating hai.",4.8.1,2,Payment & Refund Delays
+REV_0527,PayEase UPI,2026-12-20,English,1,App hangs badly on Android 14 whenever switching back from another app. Disappointed.,4.8.0,26,App Crashes & Freezing
+REV_0528,PayEase UPI,2026-12-20,English,1,Money got debited from my bank account on PayEase UPI but the merchant never received it. Been 4 days with no refund! Please fix urgently.,4.8.1,1,Payment & Refund Delays
+REV_0529,PayEase UPI,2026-12-20,Hinglish,1,Phone mein PayEase UPI bohot hang kar raha hai pichle ek hafte se.,4.8.1,0,App Crashes & Freezing
+REV_0530,PayEase UPI,2026-12-20,Hinglish,1,Latest update ke baad transaction history kholte hi PayEase UPI crash ho jata hai. Next update mein sudharo please.,4.8.1,28,App Crashes & Freezing
+REV_0531,PayEase UPI,2026-12-20,Hinglish,4,Local shops pe turant scan hota hai aur recharge pe ache cashback offers mil jate hain.,4.8.1,2,Positive Experience & Rewards
+REV_0532,PayEase UPI,2026-12-20,English,1,Cannot log back in after changing my SIM card. SMS verification fails every single time. Please fix urgently.,4.8.0,1,Login & OTP Failures
+REV_0533,PayEase UPI,2026-12-20,Hinglish,1,"Transaction fail hone ke baad refund aane mein 3 din lag gaye, bohot tension hoti hai. Thanks team.",4.8.1,21,Payment & Refund Delays
+REV_0534,PayEase UPI,2026-12-20,English,1,Cannot log back in after changing my SIM card. SMS verification fails every single time. Hope team sees this.,4.8.0,11,Login & OTP Failures
+REV_0535,PayEase UPI,2026-12-21,Hindi,2,क्यूआर कोड स्कैन होने में बहुत समय लगता है और पिन डालने पर पेमेंट फेल हो जाता है। कृपया जल्दी ठीक करें।,4.8.0,0,Payment & Refund Delays
+REV_0536,PayEase UPI,2026-12-21,Hinglish,2,Har do din mein apne aap logout ho jata hai aur phir se bank verify karna padta hai.,4.8.0,0,Login & OTP Failures
+REV_0537,PayEase UPI,2026-12-21,Hindi,1,बिजली के बिल के लिए दो बार पैसे कट गए। बहुत ही खराब पेमेंट सिस्टम है। धन्यवाद।,4.8.1,49,Payment & Refund Delays
+REV_0538,PayEase UPI,2026-12-21,Hinglish,1,"Support chat mein bas useless bot laga rakha hai, kisi real agent se baat hi nahi hoti. Thanks team.",4.8.1,0,Customer Support Unresponsive
+REV_0539,PayEase UPI,2026-12-21,English,1,OTP arrives after 10 minutes when the session has already expired. Using on Android.,4.8.0,1,Login & OTP Failures
+REV_0540,PayEase UPI,2026-12-21,Hinglish,2,"5 din pehle ticket raise kiya tha stuck payment ke liye, bina solve kiye close kar diya.",4.8.1,0,Customer Support Unresponsive
+REV_0541,PayEase UPI,2026-12-21,English,1,OTP arrives after 10 minutes when the session has already expired. Please fix urgently.,4.8.0,0,Login & OTP Failures
+REV_0542,PayEase UPI,2026-12-21,English,2,No phone helpline number available and email support never replies. Thanks.,4.8.1,1,Customer Support Unresponsive
+REV_0543,PayEase UPI,2026-12-21,English,2,Screen goes blank white whenever I try to check my bank balance. Using on Android.,4.8.0,0,App Crashes & Freezing
+REV_0544,PayEase UPI,2026-12-21,Hinglish,2,Shaam ke time PayEase UPI pe UPI payment processing pe hi ghumta rehta hai. Thanks team.,4.8.1,0,Payment & Refund Delays
+REV_0545,PayEase UPI,2026-12-21,English,1,App hangs badly on Android 14 whenever switching back from another app.,4.8.0,18,App Crashes & Freezing
+REV_0546,PayEase UPI,2026-12-21,English,2,Bank server error keeps popping up even when other UPI apps work fine. Using on Android.,4.8.0,0,Payment & Refund Delays
+REV_0547,PayEase UPI,2026-12-21,Hinglish,2,"Splash screen pe hi app freeze ho jata hai, force stop karke dubara kholna padta hai. Bohot irritating hai.",4.8.0,2,App Crashes & Freezing
+REV_0548,PayEase UPI,2026-12-21,Hinglish,2,"Splash screen pe hi app freeze ho jata hai, force stop karke dubara kholna padta hai. Bohot irritating hai.",4.8.1,45,App Crashes & Freezing
+REV_0549,PayEase UPI,2026-12-21,Hindi,1,"लेटेस्ट अपडेट के बाद ऐप बिल्कुल बेकार हो गया है, पेमेंट के बीच में क्रैश हो जाता है। कृपया जल्दी ठीक करें।",4.8.0,0,App Crashes & Freezing
+REV_0550,PayEase UPI,2026-12-21,English,1,"Ever since the v4.8 update, PayEase UPI crashes immediately when I tap on transaction history.",4.8.1,0,App Crashes & Freezing
+REV_0551,PayEase UPI,2026-12-22,English,1,Failed transaction took 72 hours to refund. Very stressful when paying bills. Please fix urgently.,4.8.0,0,Payment & Refund Delays
+REV_0552,PayEase UPI,2026-12-22,Hinglish,1,"Ekdam bekaar update hai, payment ke beech mein app band ho jata hai. Next update mein sudharo please.",4.8.1,21,App Crashes & Freezing
+REV_0553,PayEase UPI,2026-12-22,Hindi,1,बिजली के बिल के लिए दो बार पैसे कट गए। बहुत ही खराब पेमेंट सिस्टम है। बहुत निराशा हुई।,4.8.0,0,Payment & Refund Delays
+REV_0554,PayEase UPI,2026-12-22,Hinglish,2,Shaam ke time PayEase UPI pe UPI payment processing pe hi ghumta rehta hai. Next update mein sudharo please.,4.8.0,28,Payment & Refund Delays
+REV_0555,PayEase UPI,2026-12-22,Hinglish,1,Latest update ke baad transaction history kholte hi PayEase UPI crash ho jata hai. Bohot irritating hai.,4.8.0,5,App Crashes & Freezing
+REV_0556,PayEase UPI,2026-12-22,English,1,Money got debited from my bank account on PayEase UPI but the merchant never received it. Been 4 days with no refund! Hope team sees this.,4.8.1,29,Payment & Refund Delays
+REV_0557,PayEase UPI,2026-12-22,Hinglish,1,"Transaction fail hone ke baad refund aane mein 3 din lag gaye, bohot tension hoti hai.",4.8.0,0,Payment & Refund Delays
+REV_0558,PayEase UPI,2026-12-22,Hinglish,2,Dusre apps mein UPI mast chal raha hai par PayEase UPI mein hamesha bank server down batata hai. Jaldi fix karo bhai.,4.8.0,0,Payment & Refund Delays
+REV_0559,PayEase UPI,2026-12-22,English,1,OTP arrives after 10 minutes when the session has already expired. Hope team sees this.,4.8.0,1,Login & OTP Failures
+REV_0560,PayEase UPI,2026-12-22,Hinglish,2,Har do din mein apne aap logout ho jata hai aur phir se bank verify karna padta hai. Next update mein sudharo please.,4.8.0,0,Login & OTP Failures
+REV_0561,PayEase UPI,2026-12-22,Hindi,1,दूसरे ऐप से वापस आने पर PayEase UPI बहुत ज़्यादा हैंग होता है। धन्यवाद।,4.8.0,0,App Crashes & Freezing
+REV_0562,PayEase UPI,2026-12-22,Hindi,2,शुरुआती स्क्रीन पर ही ऐप फ्रीज हो जाता है। पेमेंट करने के लिए दो बार बंद करके चालू करना पड़ता है। धन्यवाद।,4.8.0,1,App Crashes & Freezing
+REV_0563,PayEase UPI,2026-12-22,English,1,Failed transaction took 72 hours to refund. Very stressful when paying bills. Please fix urgently.,4.8.1,0,Payment & Refund Delays
+REV_0564,PayEase UPI,2026-12-22,Hinglish,2,QR scan karne mein itna time lagta hai aur end mein payment failed dikha deta hai. Bohot irritating hai.,4.8.0,0,Payment & Refund Delays
+REV_0565,PayEase UPI,2026-12-23,English,2,UPI payment gets stuck on processing screen every evening during peak hours.,4.8.1,12,Payment & Refund Delays
+REV_0566,PayEase UPI,2026-12-23,Hindi,1,फेल ट्रांजैक्शन का रिफंड आने में 72 घंटे लग गए। बिल भरते समय बहुत परेशानी होती है। कृपया जल्दी ठीक करें।,4.8.0,53,Payment & Refund Delays
+REV_0567,PayEase UPI,2026-12-23,Hindi,2,शुरुआती स्क्रीन पर ही ऐप फ्रीज हो जाता है। पेमेंट करने के लिए दो बार बंद करके चालू करना पड़ता है। उम्मीद है टीम इसे सुधारेगी।,4.8.0,1,App Crashes & Freezing
+REV_0568,PayEase UPI,2026-12-23,English,2,App keeps logging me out randomly every two days and asks for device binding again. Using on Android.,4.8.0,5,Login & OTP Failures
+REV_0569,PayEase UPI,2026-12-23,Hinglish,2,"5 din pehle ticket raise kiya tha stuck payment ke liye, bina solve kiye close kar diya.",4.8.1,1,Customer Support Unresponsive
+REV_0570,PayEase UPI,2026-12-23,Hinglish,2,Dusre apps mein UPI mast chal raha hai par PayEase UPI mein hamesha bank server down batata hai.,4.8.0,1,Payment & Refund Delays
+REV_0571,PayEase UPI,2026-12-23,English,2,Bank server error keeps popping up even when other UPI apps work fine. Hope team sees this.,4.8.0,1,Payment & Refund Delays
+REV_0572,PayEase UPI,2026-12-23,English,1,"Ever since the v4.8 update, PayEase UPI crashes immediately when I tap on transaction history. Disappointed.",4.8.0,15,App Crashes & Freezing
+REV_0573,PayEase UPI,2026-12-23,English,1,Failed transaction took 72 hours to refund. Very stressful when paying bills. Hope team sees this.,4.8.0,2,Payment & Refund Delays
+REV_0574,PayEase UPI,2026-12-23,Hinglish,2,QR scan karne mein itna time lagta hai aur end mein payment failed dikha deta hai. Bohot irritating hai.,4.8.0,2,Payment & Refund Delays
+REV_0575,PayEase UPI,2026-12-23,English,1,Support chat is just a useless bot that loops the same answers. Impossible to reach a human. Using on Android.,4.8.0,21,Customer Support Unresponsive
+REV_0576,PayEase UPI,2026-12-23,Hinglish,2,Bank balance check karne jao toh screen blank white ho jati hai.,4.8.0,0,App Crashes & Freezing
+REV_0577,PayEase UPI,2026-12-23,English,1,Unusable after the latest patch. Keeps crashing mid-payment! Please fix urgently.,4.8.1,0,App Crashes & Freezing
+REV_0578,PayEase UPI,2026-12-24,English,1,"Ever since the v4.8 update, PayEase UPI crashes immediately when I tap on transaction history. Using on Android.",4.8.0,12,App Crashes & Freezing
+REV_0579,PayEase UPI,2026-12-24,Hindi,2,कोई हेल्पलाइन नंबर नहीं है और ईमेल का कभी जवाब नहीं आता। बहुत निराशा हुई।,4.8.0,5,Customer Support Unresponsive
+REV_0580,PayEase UPI,2026-12-24,Hindi,1,PayEase UPI से बैंक खाते से पैसे कट गए लेकिन सामने वाले को नहीं मिले। 4 दिन हो गए रिफंड नहीं आया! कृपया जल्दी ठीक करें।,4.8.1,2,Payment & Refund Delays
+REV_0581,PayEase UPI,2026-12-24,Hindi,2,बाकी ऐप्स सही चल रहे हैं पर इसमें बार-बार बैंक सर्वर एरर दिखाता है। बहुत निराशा हुई।,4.8.1,45,Payment & Refund Delays
+REV_0582,PayEase UPI,2026-12-24,English,1,"Ever since the v4.8 update, PayEase UPI crashes immediately when I tap on transaction history. Disappointed.",4.8.0,18,App Crashes & Freezing
+REV_0583,PayEase UPI,2026-12-24,Hindi,2,बैंक बैलेंस चेक करने पर स्क्रीन पूरी सफेद हो जाती है। बहुत निराशा हुई।,4.8.0,0,App Crashes & Freezing
+REV_0584,PayEase UPI,2026-12-24,Hinglish,5,"Daily use ke liye best app hai, bill reminders aur split expense feature kaafi helpful hai. Keep it up!",4.8.0,2,Positive Experience & Rewards
+REV_0585,PayEase UPI,2026-12-24,Hinglish,2,Update ke baad fingerprint lock kaam nahi kar raha PayEase UPI mein.,4.8.1,2,Login & OTP Failures
+REV_0586,PayEase UPI,2026-12-24,Hinglish,1,Electricity bill ke liye double payment deduct ho gaya auto-pay se. Jaldi fix karo bhai.,4.8.0,5,Payment & Refund Delays
+REV_0587,PayEase UPI,2026-12-24,Hinglish,1,Latest update ke baad transaction history kholte hi PayEase UPI crash ho jata hai. Jaldi fix karo bhai.,4.8.0,0,App Crashes & Freezing
+REV_0588,PayEase UPI,2026-12-24,Hinglish,4,Local shops pe turant scan hota hai aur recharge pe ache cashback offers mil jate hain. Mast kaam!,4.8.1,0,Positive Experience & Rewards
+REV_0589,PayEase UPI,2026-12-24,English,1,Cannot log back in after changing my SIM card. SMS verification fails every single time. Please fix urgently.,4.8.0,28,Login & OTP Failures
+REV_0590,PayEase UPI,2026-12-24,English,1,Failed transaction took 72 hours to refund. Very stressful when paying bills.,4.8.1,0,Payment & Refund Delays
+REV_0591,PayEase UPI,2026-12-24,Hinglish,1,Electricity bill ke liye double payment deduct ho gaya auto-pay se. Thanks team.,4.8.0,5,Payment & Refund Delays
+REV_0592,PayEase UPI,2026-12-25,Hindi,1,ओटीपी 10 मिनट बाद आता है जब तक सेशन एक्सपायर हो चुका होता है। बहुत निराशा हुई।,4.8.0,0,Login & OTP Failures
+REV_0593,PayEase UPI,2026-12-25,Hindi,2,बैंक बैलेंस चेक करने पर स्क्रीन पूरी सफेद हो जाती है। कृपया जल्दी ठीक करें।,4.8.0,45,App Crashes & Freezing
+REV_0594,PayEase UPI,2026-12-25,English,2,Bank server error keeps popping up even when other UPI apps work fine. Thanks.,4.8.1,0,Payment & Refund Delays
+REV_0595,PayEase UPI,2026-12-25,Hindi,2,फंसे हुए रिफंड के लिए 5 दिन पहले शिकायत की थी और बिना समाधान के टिकट बंद कर दिया गया। कृपया जल्दी ठीक करें।,4.8.0,1,Customer Support Unresponsive
+REV_0596,PayEase UPI,2026-12-25,English,4,Works reliably at local shops and great cashback vouchers on mobile recharges. Keep it up.,4.8.1,5,Positive Experience & Rewards
+REV_0597,PayEase UPI,2026-12-25,English,2,App freezes completely on the splash screen. Have to force close it twice just to pay. Please fix urgently.,4.8.1,2,App Crashes & Freezing
+REV_0598,PayEase UPI,2026-12-25,English,1,Support chat is just a useless bot that loops the same answers. Impossible to reach a human. Please fix urgently.,4.8.0,20,Customer Support Unresponsive
+REV_0599,PayEase UPI,2026-12-25,Hindi,1,दूसरे ऐप से वापस आने पर PayEase UPI बहुत ज़्यादा हैंग होता है। उम्मीद है टीम इसे सुधारेगी।,4.8.0,2,App Crashes & Freezing
+REV_0600,PayEase UPI,2026-12-25,English,1,Money got debited from my bank account on PayEase UPI but the merchant never received it. Been 4 days with no refund! Please fix urgently.,4.8.1,30,Payment & Refund Delays
+REV_0601,PayEase UPI,2026-12-26,English,3,"Love the clean interface and instant QR scan, but yesterday ₹1,200 got stuck in processing for 4 hours before failing.",4.8.1,1,Payment & Refund Delays
+REV_0602,PayEase UPI,2026-12-26,English,3,"Cashback offers are great, however after the v4.8.1 update the app crashes every time I open transaction history.",4.8.1,2,App Crashes & Freezing
+REV_0603,PayEase UPI,2026-12-26,English,2,"Used to be my favorite UPI app, now OTP takes 5 minutes to arrive whenever I switch networks.",4.8.0,0,Login & OTP Failures
+REV_0604,PayEase UPI,2026-12-26,English,3,"Fast bank transfers overall, just wish customer support actually replied instead of sending automated bot loops.",4.8.2-beta,0,Customer Support Unresponsive
+REV_0605,PayEase UPI,2026-12-26,English,3,"Payments go through smoothly, though the home screen is way too crowded with loan ads and drains my battery.",4.8.0,1,UI Clutter & Battery Drain
+REV_0606,PayEase UPI,2026-12-26,English,4,Super reliable for daily chai and grocery payments! Deducting one star because the new spin-wheel popups are annoying.,4.8.2-beta,12,UI Clutter & Battery Drain
+REV_0607,PayEase UPI,2026-12-26,English,2,"UI looks nice, but what's the point if money gets debited from my bank and merchant says payment failed?",4.8.1,0,Payment & Refund Delays
+REV_0608,PayEase UPI,2026-12-26,English,3,"Great rewards and zero downtime during mornings, yet at night the app freezes on the PIN screen.",4.8.1,4,App Crashes & Freezing
+REV_0609,PayEase UPI,2026-12-26,English,2,"Biometric unlock works well, except whenever there's a minor update it logs me out and fails SMS verification.",4.8.1,4,Login & OTP Failures
+REV_0610,PayEase UPI,2026-12-26,English,4,"Best UPI app for splitting bills with friends, only had one bad experience where a refund ticket took 6 days to close.",4.8.1,0,Customer Support Unresponsive
+REV_0611,PayEase UPI,2026-12-26,Hinglish,3,"App ka design bahut mast hai aur scan fast hota hai, par kal 2000 rs atak gaye aur abhi tak refund nahi aaya.",4.8.1,4,Payment & Refund Delays
+REV_0612,PayEase UPI,2026-12-26,Hinglish,3,"Cashback toh accha milta hai bhai, lekin naye update ke baad history kholte hi app band ho jata hai.",4.8.0,0,App Crashes & Freezing
+REV_0613,PayEase UPI,2026-12-26,Hinglish,2,"Pehle ekdum smooth chalta tha PayEase, ab login karne jao toh OTP hi nahi aata time pe.",4.8.2-beta,1,Login & OTP Failures
+REV_0614,PayEase UPI,2026-12-26,Hinglish,3,Payment speed badiya hai par agar kabhi paisa phase toh customer care se baat karna namumkin hai.,4.8.0,0,Customer Support Unresponsive
+REV_0615,PayEase UPI,2026-12-26,Hinglish,3,"UPI transfer fast hai no doubt, bas home page pe itne saare faltu ads aur loan banners hata do yaar.",4.8.1,1,UI Clutter & Battery Drain
+REV_0616,PayEase UPI,2026-12-26,Hinglish,4,"Daily use ke liye best app hai, bas kabhi kabhi server busy hone par payment pending dikhata hai.",4.8.0,19,Payment & Refund Delays
+REV_0617,PayEase UPI,2026-12-26,Hinglish,2,Rewards acche hain par phone bahut garam hota hai aur PIN dalte waqt screen freeze ho jati hai.,4.8.1,1,App Crashes & Freezing
+REV_0618,PayEase UPI,2026-12-26,Hinglish,3,"QR scanner super fast hai, par SIM verification baar baar fail hota hai dual SIM phone mein.",4.8.0,2,Login & OTP Failures
+REV_0619,PayEase UPI,2026-12-26,Hinglish,2,"Features toh saare hain app mein, lekin failed transaction ka ticket raise karo toh sirf bot reply karta hai.",4.8.1,1,Customer Support Unresponsive
+REV_0620,PayEase UPI,2026-12-26,Hinglish,3,Bhai app acchi hai par background mein bahut battery khati hai aur har click pe popup aata hai.,4.8.1,12,UI Clutter & Battery Drain
+REV_0621,PayEase UPI,2026-12-27,Hindi,3,"ऐप का इंटरफ़ेस बहुत अच्छा है और स्कैन तेज़ है, लेकिन कल मेरे ₹1500 कट गए और अभी तक रिफंड नहीं मिला।",4.8.2-beta,4,Payment & Refund Delays
+REV_0622,PayEase UPI,2026-12-27,Hindi,3,"कैशबैक ऑफ़र तो बढ़िया हैं, पर नए अपडेट के बाद ट्रांज़ैक्शन हिस्ट्री खोलते ही ऐप क्रैश हो जाता है।",4.8.1,2,App Crashes & Freezing
+REV_0623,PayEase UPI,2026-12-27,Hindi,2,"पहले यह सबसे अच्छा यूपीआई ऐप था, अब लॉगिन करते समय ओटीपी आने में बहुत देर लगती है।",4.8.1,12,Login & OTP Failures
+REV_0624,PayEase UPI,2026-12-27,Hindi,3,"पेमेंट जल्दी हो जाता है, बस कस्टमर सपोर्ट से कोई सही जवाब नहीं मिलता और सिर्फ़ बॉट बात करता है।",4.8.0,0,Customer Support Unresponsive
+REV_0625,PayEase UPI,2026-12-27,Hindi,3,"रोज़मर्रा के पेमेंट के लिए ऐप सही है, लेकिन होम स्क्रीन पर बहुत ज़्यादा विज्ञापन और लोन के बैनर हैं।",4.8.2-beta,0,UI Clutter & Battery Drain
+REV_0626,PayEase UPI,2026-12-27,Hindi,4,"ज़्यादातर समय पेमेंट तुरंत हो जाता है, बस शाम के समय कभी-कभी सर्वर डाउन होने से पैसा अटक जाता है।",4.8.2-beta,0,Payment & Refund Delays
+REV_0627,PayEase UPI,2026-12-27,Hindi,2,डिज़ाइन सुंदर है लेकिन पिन डालने वाली स्क्रीन पर ऐप बार-बार हैंग हो जाता है।,4.8.1,2,App Crashes & Freezing
+REV_0628,PayEase UPI,2026-12-27,Hindi,3,"बैंक लिंक करना आसान है, पर हर अपडेट के बाद दोबारा सिम वेरिफिकेशन फेल हो जाता है।",4.8.0,1,Login & OTP Failures
+REV_0629,PayEase UPI,2026-12-27,Hindi,3,"कैशबैक और रिवॉर्ड्स अच्छे हैं, लेकिन जब रिफंड फंसता है तो मदद मिलना बहुत मुश्किल है।",4.8.1,1,Customer Support Unresponsive
+REV_0630,PayEase UPI,2026-12-27,Hindi,4,"तेज़ और सुरक्षित यूपीआई ऐप है, बस बैटरी की खपत थोड़ी कम होनी चाहिए।",4.8.1,1,UI Clutter & Battery Drain
+REV_0631,PayEase UPI,2026-12-27,English,1,Money debited twice for the same electricity bill and neither amount has been reversed in 48 hours!,4.8.0,7,Payment & Refund Delays
+REV_0632,PayEase UPI,2026-12-27,Hinglish,1,"Update v4.8.1 ne poora app kharab kar diya, khulte hi crash ho raha hai.",4.8.2-beta,2,App Crashes & Freezing
+REV_0633,PayEase UPI,2026-12-27,Hindi,5,"बहुत ही तेज़ और भरोसेमंद ऐप है, हर पेमेंट पर तुरंत कैशबैक मिलता है।",4.8.2-beta,0,Positive Experience & Rewards
+REV_0634,PayEase UPI,2026-12-27,English,5,Zero failed transactions all week and instant rewards on merchant QR payments.,4.8.1,4,Positive Experience & Rewards
+REV_0635,PayEase UPI,2026-12-27,Hinglish,4,"Sabse fast UPI app hai, bill splitting aur auto-pay feature bahut kaam ka hai.",4.8.2-beta,1,Positive Experience & Rewards
+REV_0636,PayEase UPI,2026-12-27,English,1,Stuck on the 'Verifying mobile number' screen for two days straight after reinstalling.,4.8.1,7,Login & OTP Failures
+REV_0637,PayEase UPI,2026-12-27,Hinglish,2,Itna heavy kar diya hai app ko ki purane phone mein chalana mushkil ho gaya hai.,4.8.1,4,UI Clutter & Battery Drain
+REV_0638,PayEase UPI,2026-12-27,Hindi,1,तीन दिन से मेरा रिफंड अटका है और हेल्पलाइन पर कोई सुनने वाला नहीं है।,4.8.2-beta,2,Customer Support Unresponsive
+REV_0639,PayEase UPI,2026-12-27,English,3,"Works fine for basic transfers, nothing extraordinary compared to other UPI apps.",4.8.0,0,UI Clutter & Battery Drain
+REV_0640,PayEase UPI,2026-12-27,Hinglish,3,"Theek thaak app hai, kabhi fast chalta hai kabhi thoda slow.",4.8.1,0,Positive Experience & Rewards
+REV_0641,PayEase UPI,2026-12-28,English,3,"Love the clean interface and instant QR scan, but yesterday ₹1,200 got stuck in processing for 4 hours before failing. Please fix this soon.",4.8.1,1,Payment & Refund Delays
+REV_0642,PayEase UPI,2026-12-28,English,3,"Cashback offers are great, however after the v4.8.1 update the app crashes every time I open transaction history.",4.8.2-beta,1,App Crashes & Freezing
+REV_0643,PayEase UPI,2026-12-28,English,2,"Used to be my favorite UPI app, now OTP takes 5 minutes to arrive whenever I switch networks. Please fix this soon.",4.8.0,4,Login & OTP Failures
+REV_0644,PayEase UPI,2026-12-28,English,3,"Fast bank transfers overall, just wish customer support actually replied instead of sending automated bot loops. Hoping the next patch resolves it.",4.8.0,0,Customer Support Unresponsive
+REV_0645,PayEase UPI,2026-12-28,English,3,"Payments go through smoothly, though the home screen is way too crowded with loan ads and drains my battery.",4.8.0,0,UI Clutter & Battery Drain
+REV_0646,PayEase UPI,2026-12-28,English,4,Super reliable for daily chai and grocery payments! Deducting one star because the new spin-wheel popups are annoying. Hoping the next patch resolves it.,4.8.2-beta,0,UI Clutter & Battery Drain
+REV_0647,PayEase UPI,2026-12-28,English,2,"UI looks nice, but what's the point if money gets debited from my bank and merchant says payment failed? Hoping the next patch resolves it.",4.8.2-beta,4,Payment & Refund Delays
+REV_0648,PayEase UPI,2026-12-28,English,3,"Great rewards and zero downtime during mornings, yet at night the app freezes on the PIN screen. Hoping the next patch resolves it.",4.8.1,1,App Crashes & Freezing
+REV_0649,PayEase UPI,2026-12-28,English,2,"Biometric unlock works well, except whenever there's a minor update it logs me out and fails SMS verification.",4.8.0,0,Login & OTP Failures
+REV_0650,PayEase UPI,2026-12-28,English,4,"Best UPI app for splitting bills with friends, only had one bad experience where a refund ticket took 6 days to close. Hoping the next patch resolves it.",4.8.2-beta,2,Customer Support Unresponsive
+REV_0651,PayEase UPI,2026-12-28,Hinglish,3,"App ka design bahut mast hai aur scan fast hota hai, par kal 2000 rs atak gaye aur abhi tak refund nahi aaya. Agle update mein thik karna.",4.8.1,0,Payment & Refund Delays
+REV_0652,PayEase UPI,2026-12-28,Hinglish,3,"Cashback toh accha milta hai bhai, lekin naye update ke baad history kholte hi app band ho jata hai.",4.8.0,2,App Crashes & Freezing
+REV_0653,PayEase UPI,2026-12-28,Hinglish,2,"Pehle ekdum smooth chalta tha PayEase, ab login karne jao toh OTP hi nahi aata time pe.",4.8.1,2,Login & OTP Failures
+REV_0654,PayEase UPI,2026-12-28,Hinglish,3,Payment speed badiya hai par agar kabhi paisa phase toh customer care se baat karna namumkin hai.,4.8.1,2,Customer Support Unresponsive
+REV_0655,PayEase UPI,2026-12-28,Hinglish,3,"UPI transfer fast hai no doubt, bas home page pe itne saare faltu ads aur loan banners hata do yaar. Agle update mein thik karna.",4.8.0,0,UI Clutter & Battery Drain
+REV_0656,PayEase UPI,2026-12-28,Hinglish,4,"Daily use ke liye best app hai, bas kabhi kabhi server busy hone par payment pending dikhata hai. Agle update mein thik karna.",4.8.1,1,Payment & Refund Delays
+REV_0657,PayEase UPI,2026-12-28,Hinglish,2,Rewards acche hain par phone bahut garam hota hai aur PIN dalte waqt screen freeze ho jati hai. Jaldi fix karo isko.,4.8.1,1,App Crashes & Freezing
+REV_0658,PayEase UPI,2026-12-28,Hinglish,3,"QR scanner super fast hai, par SIM verification baar baar fail hota hai dual SIM phone mein. Agle update mein thik karna.",4.8.1,1,Login & OTP Failures
+REV_0659,PayEase UPI,2026-12-28,Hinglish,2,"Features toh saare hain app mein, lekin failed transaction ka ticket raise karo toh sirf bot reply karta hai. Agle update mein thik karna.",4.8.2-beta,7,Customer Support Unresponsive
+REV_0660,PayEase UPI,2026-12-28,Hinglish,3,Bhai app acchi hai par background mein bahut battery khati hai aur har click pe popup aata hai.,4.8.1,4,UI Clutter & Battery Drain
